@@ -31,3 +31,7 @@ title: How to preserve evidence
 ## Continue reading
 
 - [Privacy when sharing dispute evidence](./privacidade-das-evidencias.md)
+
+## Claims, proofs and verification
+
+A claim is a statement, not proof that an event occurred. A proof or attached file can support a claim, while a verification records a separate check. None automatically establishes payment finality, ownership or a favorable ruling. See the reconciled SDK documentation in [PR #798](https://github.com/sails-protocol/Sails-Protocol/pull/798).
