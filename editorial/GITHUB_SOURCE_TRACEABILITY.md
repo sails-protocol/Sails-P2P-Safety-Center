@@ -33,3 +33,12 @@
 - [Safety Center issue #21](https://github.com/sails-protocol/Sails-P2P-Safety-Center/issues/21): human keyboard/screen-reader sign-off remains separate from automated tests.
 
 **No automatic synchronization or production deploy is introduced.**
+
+## Evidence refresh — 2026-11-29
+
+- #816/#832: destination digest specification and core merged; pair, confirmation, dispute and encrypted delivery integration incomplete. Updated recipient mismatch guide.
+- #800: authenticated trade participant boundary for per-trade evidence bundle; documentation correction, not a new security fix. Updated evidence privacy guide.
+- #794: signed fee policy groundwork merged, not activated. Updated transfer checklist.
+- #798: SDK documentation reconciliation; no runtime or release change. Updated evidence preservation guide.
+
+All four guides updated in EN/PT-BR/ES. No new production capability claim.
