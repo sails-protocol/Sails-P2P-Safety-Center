@@ -19,16 +19,23 @@ try {
     const input = page.locator('input#safety-search');
     assert.equal(await input.count(), 1);
     assert.equal(await page.locator('label[for="safety-search"]').count(), 1);
+    assert.equal(await input.getAttribute('autofocus'), null, 'Search does not force the mobile keyboard open');
+    assert.equal(await page.locator('.safety-search-field svg[aria-hidden="true"]').count(), 1, 'Search icon is decorative and present');
     await input.focus();
     assert.equal(await input.evaluate(el => document.activeElement === el), true, 'Search input accepts keyboard focus');
+    const focus = await input.evaluate(el => ({color:getComputedStyle(el).outlineColor, width:getComputedStyle(el).outlineWidth, style:getComputedStyle(el).outlineStyle}));
+    assert.equal(focus.width, '2px');
+    assert.equal(focus.style, 'solid');
+    assert.notEqual(focus.color, 'rgb(0, 0, 0)', 'Keyboard focus has an explicit visible theme color');
     await page.keyboard.type('comprovantes');
     assert.equal(await input.inputValue(), 'comprovantes', 'Search accepts keyboard typing');
-    await page.locator('[aria-live="polite"] a').first().waitFor();
-    assert.ok(await page.locator('[aria-live="polite"] a').count() > 0, 'Index search results');
-    const result = page.locator('[aria-live="polite"] a').first();
+    await page.locator('.safety-search-results a').first().waitFor();
+    assert.ok(await page.locator('.safety-search-results a').count() > 0, 'Index search results');
+    const result = page.locator('.safety-search-results a').first();
     assert.match(await result.getAttribute('href'), /\/guides\//);
     await input.fill('zzz-no-matching-guide-928374');
     await page.getByText(locale.empty, {exact:true}).waitFor();
+    assert.equal(await page.locator('main a[href$="/guides/"]').count() + await page.locator('main a[href$="/guides"]').count(), 1, 'Empty search offers a route back to guides');
     checks += 3;
     await context.close();
 
@@ -37,7 +44,7 @@ try {
     const brokenPage = await brokenContext.newPage();
     assert.equal((await brokenPage.goto(base + locale.prefix + '/search', {waitUntil:'networkidle'}))?.status(), 200);
     await brokenPage.locator('[role="alert"]').getByText(locale.error, {exact:false}).waitFor();
-    assert.equal(await brokenPage.locator('[aria-live="polite"] a').count(), 0);
+    assert.equal(await brokenPage.locator('.safety-search-results a').count(), 0);
     checks++;
     await brokenContext.close();
     // Deterministic delayed response proves the visible loading state and its transition.
@@ -65,11 +72,11 @@ try {
     const matchPage = await matchContext.newPage();
     await matchPage.goto(base + locale.prefix + '/search', {waitUntil:'networkidle'});
     await matchPage.locator('#safety-search').fill('unique-title-93812');
-    await matchPage.locator('[aria-live="polite"] a[href$="/title-test"]').waitFor();
-    assert.equal(await matchPage.locator('[aria-live="polite"] a').count(), 1);
+    await matchPage.locator('.safety-search-results a[href$="/title-test"]').waitFor();
+    assert.equal(await matchPage.locator('.safety-search-results a').count(), 1);
     await matchPage.locator('#safety-search').fill('unique-body-47193');
-    await matchPage.locator('[aria-live="polite"] a[href$="/body-test"]').waitFor();
-    assert.equal(await matchPage.locator('[aria-live="polite"] a').count(), 1);
+    await matchPage.locator('.safety-search-results a[href$="/body-test"]').waitFor();
+    assert.equal(await matchPage.locator('.safety-search-results a').count(), 1);
     checks += 2;
     await matchContext.close();
 
