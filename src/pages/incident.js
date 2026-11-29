@@ -16,7 +16,7 @@ export default function IncidentGuide() {
  return <Layout title={t.title} description={t.intro}><main className="container margin-vert--lg" style={{maxWidth:850}}>
   <h1>{t.title}</h1><p>{t.intro}</p>
   <label htmlFor="incident-scenario">{t.label}</label>
-  <select id="incident-scenario" value={scenario} onChange={e=>setScenario(e.target.value)} style={{display:'block',width:'100%',padding:14,margin:'12px 0 24px',background:'var(--ifm-background-color)',color:'var(--ifm-font-color-base)',border:'1px solid var(--ifm-color-emphasis-400)',borderRadius:8}}>
+  <select id="incident-scenario" className="safety-control" value={scenario} onChange={e=>setScenario(e.target.value)}>
    <option value="">{t.placeholder}</option>{t.options.map(([id,label])=><option key={id} value={id}>{label}</option>)}
   </select>
   {selected && <section aria-live="polite"><h2>{t.options.find(([id])=>id===scenario)?.[1]}</h2><p>{selected[0]}</p><p><Link to={selected[1]}>{t.read}</Link></p></section>}

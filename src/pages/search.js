@@ -2,6 +2,7 @@ import React, {useEffect, useMemo, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import SafetyIcon from '../components/SafetyIcon';
 
 const copy = {
   en: ['Search guides', 'Search by risk, topic, or keyword', 'No results found'],
@@ -17,6 +18,7 @@ export default function SearchPage() {
   const [loading, setLoading] = useState(true);
   const indexUrl = siteConfig.baseUrl + 'knowledge/index.json';
   const [title, placeholder, empty] = copy[i18n.currentLocale] || copy.en;
+  const feedback = ({en:['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'], 'pt-BR':['Tente uma palavra mais curta ou consulte os guias por tema.', 'Explorar os guias', 'Resultados'], es:['Prueba una palabra más corta o consulta las guías por tema.', 'Explorar las guías', 'Resultados']})[i18n.currentLocale] || ['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'];
   const loadingText = {en:'Loading guides…','pt-BR':'Carregando guias…',es:'Cargando guías…'}[i18n.currentLocale] || 'Loading guides…';
   const errorMessage = {en:'Search index unavailable. Please try again later.', 'pt-BR':'A pesquisa está indisponível. Tente novamente mais tarde.', es:'La búsqueda no está disponible. Inténtalo de nuevo más tarde.'}[i18n.currentLocale] || 'Search index unavailable.';
   useEffect(() => {
@@ -38,13 +40,15 @@ export default function SearchPage() {
   return <Layout title={title}><main className="container margin-vert--lg">
     <h1>{title}</h1>
     <label htmlFor="safety-search">{placeholder}</label>
-    <input id="safety-search" type="search" value={query} onChange={e => setQuery(e.target.value)}
-      placeholder={placeholder} autoFocus
-      style={{display:'block',width:'100%',maxWidth:720,padding:14,margin:'12px 0 24px',borderRadius:8,border:'1px solid var(--ifm-color-emphasis-400)',background:'var(--ifm-background-color)',color:'var(--ifm-font-color-base)'}}/>
+    <div className="safety-search-field"><SafetyIcon name="search"/>
+      <input id="safety-search" className="safety-control" type="search" value={query} onChange={e => setQuery(e.target.value)}
+        placeholder={placeholder}/>
+    </div>
     {loading && <p role="status">{loadingText}</p>}
-    {loadError && <p role="alert">{errorMessage}</p>}
-    {query.trim() && !loadError && !loading && <div aria-live="polite">{matches.length === 0 ? <p>{empty}</p> :
-      <ul>{matches.map(g => <li key={g.url} className="margin-bottom--md">
+    {loadError && <div role="alert"><p>{errorMessage}</p><Link to="/guides/">{feedback[1]}</Link></div>}
+    <div aria-live="polite" aria-atomic="true">{query.trim() && !loadError && !loading && <p>{matches.length === 0 ? empty : `${feedback[2]}: ${matches.length}`}</p>}</div>
+    {query.trim() && !loadError && !loading && <div>{matches.length === 0 ? <><p>{feedback[0]}</p><Link to="/guides/">{feedback[1]}</Link></> :
+      <ul className="safety-search-results">{matches.map(g => <li key={g.url} className="margin-bottom--md">
         <Link to={g.url}><strong>{g.title}</strong></Link>
       </li>)}</ul>}</div>}
   </main></Layout>;
