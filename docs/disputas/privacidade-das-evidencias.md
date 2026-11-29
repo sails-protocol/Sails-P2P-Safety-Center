@@ -44,3 +44,7 @@ Do not delete originals while they remain necessary for the procedure or applica
 [Adobe: removing sensitive content and hidden data](https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/redact.html).
 
 **Editorial review:** 2026-10-10.
+
+## Access to trade evidence
+
+The reference implementation's per-trade evidence bundle endpoint requires an authenticated trade participant, as clarified in [PR #800](https://github.com/sails-protocol/Sails-Protocol/pull/800). This is a specific access boundary, not a guarantee of confidentiality for every evidence endpoint, storage provider or deployed application. Continue to minimize shared data.
