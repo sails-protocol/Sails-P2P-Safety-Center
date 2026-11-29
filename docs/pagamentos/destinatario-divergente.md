@@ -12,3 +12,7 @@ title: Unexpected payment recipient
 Do not rely solely on screenshots, QR codes, or messages outside the agreed flow.
 
 **Status:** general guidance. Crypto escrow does not automatically reverse payments made through external payment methods.
+
+## Cryptographic destination checks
+
+Sails Protocol has integrated the core of TradeCommitmentV2 and PaymentDestinationDigestV1 into its repository ([PR #832](https://github.com/sails-protocol/Sails-Protocol/pull/832), [specification #816](https://github.com/sails-protocol/Sails-Protocol/pull/816)). The design binds a salted digest of payment instructions to signed trade terms. A matching digest verifies consistency with the committed destination, not account ownership or payment receipt. Pair signing, confirmation, dispute integration and encrypted delivery of instructions remain incomplete; do not assume this protection is available in your application.
