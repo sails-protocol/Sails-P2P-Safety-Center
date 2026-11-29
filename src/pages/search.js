@@ -8,6 +8,7 @@ const copy = {
   'pt-BR': ['Buscar guias', 'Busque por risco, tema ou palavra-chave', 'Nenhum resultado encontrado'],
   es: ['Buscar guías', 'Busca por riesgo, tema o palabra clave', 'No se encontraron resultados']
 };
+const normalizeSearch = value => String(value || "").normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase();
 export default function SearchPage() {
   const {i18n, siteConfig} = useDocusaurusContext();
   const [query, setQuery] = useState('');
@@ -27,11 +28,11 @@ export default function SearchPage() {
     return () => {active = false;};
   }, [indexUrl]);
   const matches = useMemo(() => {
-    const needle = query.trim().toLocaleLowerCase();
+    const needle = normalizeSearch(query.trim());
     if (!needle) return [];
     return guides.filter(g => g.locale === i18n.currentLocale &&
-      [g.title, g.content].some(v => String(v || '').toLocaleLowerCase().includes(needle)))
-      .sort((a,b) => Number(String(b.title || '').toLocaleLowerCase().includes(needle)) - Number(String(a.title || '').toLocaleLowerCase().includes(needle)))
+      [g.title, g.content].some(v => normalizeSearch(v).includes(needle)))
+      .sort((a,b) => Number(normalizeSearch(b.title).includes(needle)) - Number(normalizeSearch(a.title).includes(needle)))
       .slice(0, 40);
   }, [query, guides, i18n.currentLocale]);
   return <Layout title={title}><main className="container margin-vert--lg">
