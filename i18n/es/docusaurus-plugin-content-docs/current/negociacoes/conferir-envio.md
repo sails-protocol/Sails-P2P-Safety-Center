@@ -31,3 +31,7 @@ Detén nuevos envíos y consulta el soporte oficial de la cartera o servicio. No
 **Fuentes:** [MetaMask: red o dirección incorrecta](https://support.metamask.io/manage-crypto/move-crypto/send/funds-sent-on-wrong-network) — referencia específica de esa cartera; [Bitcoin.org: precauciones y confirmaciones](https://bitcoin.org/en/you-need-to-know) — referencia específica de Bitcoin.
 
 **Revisión editorial:** 2026-10-10.
+
+## Políticas de comisiones firmadas
+
+El repositorio contiene código preparatorio de políticas de comisiones firmadas y verificación previa a la firma en el SDK ([PR #794](https://github.com/sails-protocol/Sails-Protocol/pull/794)). No está activado; las claves de autoridad y la integración siguen pendientes. No presupongas que tu billetera realiza estas comprobaciones automáticamente. Revisa las salidas, comisiones y destinatarios reales antes de firmar.
