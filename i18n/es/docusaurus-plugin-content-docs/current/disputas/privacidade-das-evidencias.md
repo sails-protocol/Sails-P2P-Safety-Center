@@ -44,3 +44,7 @@ No elimines originales mientras sean necesarios para el procedimiento o la conse
 [Adobe: eliminación de contenido sensible y datos ocultos](https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/redact.html).
 
 **Revisión editorial:** 2026-10-10.
+
+## Acceso a las pruebas de la operación
+
+El endpoint del conjunto de pruebas por operación de la implementación de referencia exige un participante autenticado, según aclara la [PR #800](https://github.com/sails-protocol/Sails-Protocol/pull/800). Es un límite de acceso específico, no una garantía de confidencialidad de todos los endpoints, proveedores de almacenamiento o aplicaciones desplegadas. Sigue minimizando los datos compartidos.

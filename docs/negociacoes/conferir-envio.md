@@ -31,3 +31,7 @@ Stop new transfers and consult official wallet or service support. Do not give r
 **Sources:** [MetaMask: wrong network or address](https://support.metamask.io/manage-crypto/move-crypto/send/funds-sent-on-wrong-network) — wallet-specific reference; [Bitcoin.org: precautions and confirmations](https://bitcoin.org/en/you-need-to-know) — Bitcoin-specific reference.
 
 **Editorial review:** 2026-10-10.
+
+## Signed fee policies
+
+The repository contains preparatory signed fee-policy and SDK pre-sign verification code ([PR #794](https://github.com/sails-protocol/Sails-Protocol/pull/794)). It is not activated; authority keys and integration remain pending. Do not assume your wallet performs these checks automatically. Review the actual outputs, fee amounts and recipients before signing.

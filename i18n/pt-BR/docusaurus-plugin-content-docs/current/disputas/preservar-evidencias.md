@@ -32,3 +32,7 @@ title: Como preservar evidências
 ## Continue a leitura
 
 - [Privacidade ao compartilhar evidências](./privacidade-das-evidencias.md)
+
+## Alegações, provas e verificações
+
+Uma alegação é uma declaração, não uma prova de que um evento ocorreu. Uma prova ou arquivo anexado pode sustentar uma alegação, enquanto uma verificação registra uma checagem distinta. Nenhum deles estabelece automaticamente finalidade do pagamento, titularidade ou decisão favorável. Consulte a documentação reconciliada do SDK na [PR #798](https://github.com/sails-protocol/Sails-Protocol/pull/798).

@@ -12,3 +12,7 @@ title: Destinatario de pago diferente
 No confíes únicamente en capturas de pantalla, códigos QR o mensajes fuera del flujo acordado.
 
 **Estado:** orientación general. El escrow de criptoactivos no revierte automáticamente pagos realizados mediante métodos externos.
+
+## Verificación criptográfica del destino
+
+Sails Protocol integró en su repositorio el núcleo de TradeCommitmentV2 y PaymentDestinationDigestV1 ([PR #832](https://github.com/sails-protocol/Sails-Protocol/pull/832), [especificación #816](https://github.com/sails-protocol/Sails-Protocol/pull/816)). El diseño vincula un resumen criptográfico con salt de las instrucciones a los términos firmados. La coincidencia verifica la consistencia con el destino comprometido, no la titularidad de la cuenta ni la recepción. La integración con la firma, confirmación, disputa y entrega cifrada de instrucciones sigue incompleta; no presupongas disponibilidad en tu aplicación.

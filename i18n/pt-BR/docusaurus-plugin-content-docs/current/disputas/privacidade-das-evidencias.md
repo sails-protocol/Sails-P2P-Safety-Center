@@ -44,3 +44,7 @@ Não apague os originais enquanto forem necessários ao procedimento ou à prese
 [Adobe: remoção de conteúdo sensível e dados ocultos](https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/redact.html).
 
 **Revisão editorial:** 2026-10-10.
+
+## Acesso às evidências da negociação
+
+O endpoint de conjunto de evidências por negociação da implementação de referência exige um participante autenticado, conforme esclarecido na [PR #800](https://github.com/sails-protocol/Sails-Protocol/pull/800). Esse é um limite de acesso específico, não uma garantia de confidencialidade de todos os endpoints, provedores de armazenamento ou aplicações implantadas. Continue minimizando os dados compartilhados.
