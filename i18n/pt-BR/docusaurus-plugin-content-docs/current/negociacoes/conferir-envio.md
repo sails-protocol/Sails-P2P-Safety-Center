@@ -31,3 +31,7 @@ Interrompa novos envios e consulte o suporte oficial da carteira ou serviço. N�
 **Fontes:** [MetaMask: envio para rede ou endereço incorreto](https://support.metamask.io/manage-crypto/move-crypto/send/funds-sent-on-wrong-network) — referência específica dessa carteira; [Bitcoin.org: cuidados e confirmações](https://bitcoin.org/en/you-need-to-know) — referência específica do Bitcoin.
 
 **Revisão editorial:** 2026-10-10.
+
+## Políticas de taxas assinadas
+
+O repositório contém código preparatório de política de taxas assinada e verificação no SDK antes da assinatura ([PR #794](https://github.com/sails-protocol/Sails-Protocol/pull/794)). Não está ativado; as chaves de autoridade e a integração permanecem pendentes. Não presuma que sua carteira faça essas verificações automaticamente. Confira as saídas, taxas e destinatários reais antes de assinar.
