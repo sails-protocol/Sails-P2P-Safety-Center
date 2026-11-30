@@ -5,7 +5,7 @@
 .flow > ol > li:not(:last-child)::after { content: ''; position: absolute; right: -1rem; top: 50%; width: .45rem; height: .45rem; border-top: 1.5px solid var(--ifm-color-emphasis-600); border-right: 1.5px solid var(--ifm-color-emphasis-600); transform: rotate(45deg); }
 .flow strong { display: block; margin-bottom: .35rem; color: var(--ifm-heading-color); }
 .flow p { margin: 0; }
-@media (max-width: 996px) {
+@media (max-width: 1200px) {
   .flow > ol { grid-template-columns: minmax(0, 1fr); }
   .flow > ol > li:not(:last-child)::after { right: auto; left: 50%; top: auto; bottom: -1rem; transform: rotate(135deg); }
 }

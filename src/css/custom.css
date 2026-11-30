@@ -131,3 +131,6 @@ html:root[data-theme='dark'] {--sails-control-border:#8795a5;--sails-focus:#8bb8
 .safety-search-field > .safetyIcon {position:absolute;inset-inline-start:15px;top:50%;transform:translateY(-50%);color:var(--sails-muted);pointer-events:none}
 .safety-search-field:focus-within > .safetyIcon {color:var(--sails-focus)}
 @media(forced-colors:active){.safety-control{border-color:ButtonText}.safety-control:focus{outline-color:Highlight}.navbar-search-icon::before{background-color:LinkText}}
+
+/* Long article titles need the full line on narrow phones. */
+@media(max-width:560px){.pagination-nav{grid-template-columns:minmax(0,1fr)}.pagination-nav__link--next{grid-column:1}}
