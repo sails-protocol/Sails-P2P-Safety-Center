@@ -33,6 +33,7 @@ try {
     assert.ok(await page.locator('.safety-search-results a').count() > 0, 'Index search results');
     const result = page.locator('.safety-search-results a').first();
     assert.match(await result.getAttribute('href'), /\/guides\//);
+    assert.notEqual(await result.getAttribute('target'), '_blank', 'Internal guide results stay in the current tab');
     await input.fill('zzz-no-matching-guide-928374');
     await page.getByText(locale.empty, {exact:true}).waitFor();
     assert.equal(await page.locator('main a[href$="/guides/"]').count() + await page.locator('main a[href$="/guides"]').count(), 1, 'Empty search offers a route back to guides');

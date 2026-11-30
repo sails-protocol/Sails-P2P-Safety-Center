@@ -49,7 +49,7 @@ export default function SearchPage() {
     <div aria-live="polite" aria-atomic="true">{query.trim() && !loadError && !loading && <p>{matches.length === 0 ? empty : `${feedback[2]}: ${matches.length}`}</p>}</div>
     {query.trim() && !loadError && !loading && <div>{matches.length === 0 ? <><p>{feedback[0]}</p><Link to="/guides/">{feedback[1]}</Link></> :
       <ul className="safety-search-results">{matches.map(g => <li key={g.url} className="margin-bottom--md">
-        <Link to={g.url}><strong>{g.title}</strong></Link>
+        <Link to={new URL(g.url).pathname}><strong>{g.title}</strong></Link>
       </li>)}</ul>}</div>}
   </main></Layout>;
 }
