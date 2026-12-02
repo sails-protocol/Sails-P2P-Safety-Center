@@ -19,6 +19,11 @@ Un árbitro puede ayudar a evaluar una disputa, pero no verifica automáticament
 - Distingue hechos verificables de capturas, afirmaciones e interpretaciones.
 - Declara conflictos de interés y evita acuerdos privados con las partes.
 
+## Una decisión no equivale a una liquidación concluida
+- Comprueba por separado la decisión registrada y el estado de la liquidación en la interfaz oficial.
+- Una decisión arbitral no demuestra por sí sola que se hayan reunido las firmas necesarias ni que se haya completado una transferencia.
+- Si la ejecución sigue siendo incierta, utiliza el proceso documentado de soporte o conciliación. No supongas que ha fallado ni autorices un pago duplicado solo porque falta la confirmación.
+
 ## Si un árbitro actúa de mala fe
 Registra el incidente por el canal formal disponible. No supongas que la elección, la garantía, la penalización o la retirada del colateral están implementadas sin una política aprobada y evidencia técnica en producción.
 
