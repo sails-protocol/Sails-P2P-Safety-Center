@@ -19,6 +19,11 @@ An arbitrator helps assess a dispute; they do not automatically verify bank sett
 - Separate independently verifiable facts from screenshots, claims and interpretations.
 - Disclose conflicts of interest and avoid private arrangements with either party.
 
+## A decision is not a completed settlement
+- Check the recorded decision and the actual settlement status separately in the official interface.
+- A ruling does not by itself prove that the required signatures were collected or that a transfer was completed.
+- If execution remains uncertain, use the documented support or reconciliation process. Do not assume failure or authorize a duplicate payment solely because confirmation is missing.
+
 ## If an arbitrator acts in bad faith
 Record the event through the platform's documented escalation path. Do not assume an arbitrator's bond, election, slashing or withdrawal process is live unless the deployed protocol explicitly documents and proves it.
 
