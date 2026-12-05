@@ -22,6 +22,8 @@ Confira ativo, rede, valor, destino, instruções de pagamento, taxas, modelo de
 
 
 
+<LegalSettlementFlow />
+
 **Alternativa textual:** Primeiro, as partes assumem o compromisso da negociação, verificam o financiamento e prosseguem com o pagamento e as evidências. Se surgir uma disputa, obtenha a decisão aplicável. Com ou sem disputa, é necessário obter a autorização de liquidação exigida antes de verificar se a liquidação foi confirmada. Se confirmada, o resultado está confirmado. Se não estiver confirmada ou for desconhecida, o resultado permanece pendente, em recuperação ou sem resolução; reconcilie as evidências disponíveis antes de agir novamente.
 
 Diagrama conceitual ilustrativo, não a máquina de estados normativa nem uma promessa de que todos os métodos suportam todos os caminhos. Não deduza transferência confirmada de uma decisão registrada ou submissão pendente.
