@@ -31,6 +31,13 @@ jobs:
         run: npm run test:knowledge
       - name: Verify publication content and languages
         run: npm run check:publication
+      - name: Verify legal preview pages
+        run: node scripts/check-legal-preview.cjs
+      - name: Block publication of non-effective legal previews
+        if: github.event_name != 'pull_request'
+        run: |
+          echo "::error::Legal review previews must not be deployed. Replace with approved effective documents and remove this staging gate through review."
+          exit 1
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
