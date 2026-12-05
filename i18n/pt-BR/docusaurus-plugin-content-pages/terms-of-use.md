@@ -2,9 +2,9 @@
 title: "Termos de Uso — Interfaces operadas pelo Sails"
 ---
 
-**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Não integrar nem publicar este candidato.**
+**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Minuta pública para informação e revisão; não constitui termos vinculantes nem política de privacidade vigente. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
 
-**Candidato à revisão v0.7 — não vigente.** Data de vigência: [pendente]. Operador: [razão social, jurisdição, endereço e contato pendentes]. Esses campos devem ser preenchidos antes da publicação.
+**Candidato à revisão v0.7 — não vigente.** Data de vigência: [pendente]. Operador: [razão social, jurisdição, endereço e contato pendentes]. Esses campos devem ser preenchidos antes da vigência.
 
 ## 1. Escopo e aceitação
 Estes Termos regem os sites, aplicativos e serviços relacionados identificados como operados pela entidade acima (Operador). Ao aceitar os Termos e utilizar esses serviços, você concorda com as condições aplicáveis. O Sails Protocol e o SDK de código aberto são regidos separadamente pelas licenças de seus repositórios. Implementações, nós, carteiras e interfaces independentes podem ter termos próprios. A mera implementação do protocolo não torna um operador independente representante do Operador. Nada aqui afasta responsabilidades decorrentes das atividades efetivas do Operador ou da legislação obrigatória.

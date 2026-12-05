@@ -2,9 +2,9 @@
 title: "Privacy Policy — Sails-operated interfaces"
 ---
 
-**REVIEW PREVIEW — NOT EFFECTIVE. Do not merge or publish this candidate.**
+**REVIEW PREVIEW — NOT EFFECTIVE. Public draft for information and review only; not binding terms or an operative privacy notice. No acceptance is requested. Legal review and operator details remain pending.**
 
-**Review candidate v0.7 — not effective.** Controller: [registered legal name, address, jurisdiction and privacy contact pending]. Effective date: [pending]. This notice must be reconciled with the actual deployment before publication.
+**Review candidate v0.7 — not effective.** Controller: [registered legal name, address, jurisdiction and privacy contact pending]. Effective date: [pending]. This notice must be reconciled with the actual deployment before effectiveness.
 
 ## 1. Scope and responsibility
 This notice describes personal information processed in connection with the services operated by the identified controller. Independent wallets, nodes, arbiters and payment providers may have their own responsibilities and notices. Their role depends on their actual activities. This notice does not govern all deployments of open-source Sails software or all independently maintained blockchain records.

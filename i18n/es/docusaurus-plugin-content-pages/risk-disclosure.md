@@ -2,7 +2,7 @@
 title: "Divulgación de Riesgos — Interfaces operadas por Sails"
 ---
 
-**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. No integrar ni publicar este candidato.**
+**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. Borrador público para información y revisión; no constituye términos vinculantes ni política de privacidad vigente. No se solicita aceptación. La revisión jurídica y los datos del operador siguen pendientes.**
 
 **Candidato a revisión v0.7 — no vigente.** Se aplica únicamente a los servicios efectivamente ofrecidos por el Operador identificado. Complementa, sin sustituir, los Términos de Uso, la Política de Privacidad ni las protecciones legales obligatorias.
 

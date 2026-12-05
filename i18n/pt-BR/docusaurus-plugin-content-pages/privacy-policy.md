@@ -2,9 +2,9 @@
 title: "Política de Privacidade — Interfaces operadas pelo Sails"
 ---
 
-**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Não integrar nem publicar este candidato.**
+**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Minuta pública para informação e revisão; não constitui termos vinculantes nem política de privacidade vigente. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
 
-**Candidato à revisão v0.7 — não vigente.** Controlador: [razão social, endereço, jurisdição e contato de privacidade pendentes]. Data de vigência: [pendente]. Este aviso deve ser reconciliado com a implantação efetiva antes da publicação.
+**Candidato à revisão v0.7 — não vigente.** Controlador: [razão social, endereço, jurisdição e contato de privacidade pendentes]. Data de vigência: [pendente]. Este aviso deve ser reconciliado com a implantação efetiva antes da vigência.
 
 ## 1. Escopo e responsabilidade
 Este aviso descreve informações pessoais tratadas em conexão com os serviços operados pelo controlador identificado. Carteiras, nós, árbitros e provedores de pagamento independentes podem ter responsabilidades e avisos próprios, conforme suas atividades efetivas. Este aviso não rege todas as implementações do software Sails de código aberto nem todos os registros blockchain mantidos independentemente.

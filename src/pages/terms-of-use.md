@@ -2,9 +2,9 @@
 title: "Terms of Use — Sails-operated interfaces"
 ---
 
-**REVIEW PREVIEW — NOT EFFECTIVE. Do not merge or publish this candidate.**
+**REVIEW PREVIEW — NOT EFFECTIVE. Public draft for information and review only; not binding terms or an operative privacy notice. No acceptance is requested. Legal review and operator details remain pending.**
 
-**Review candidate v0.7 — not effective.** Effective date: [pending]. Operator: [registered legal name, jurisdiction, address and contact pending]. These fields must be completed before publication.
+**Review candidate v0.7 — not effective.** Effective date: [pending]. Operator: [registered legal name, jurisdiction, address and contact pending]. These fields must be completed before effectiveness.
 
 ## 1. Scope and acceptance
 These Terms govern the websites, applications and related services identified as operated by the entity named above (the Operator). By accepting these Terms and using those services, you agree to their applicable conditions. The open-source Sails Protocol and SDK are separately governed by their repository licenses. Independent deployments, nodes, wallets and interfaces may have their own terms. Merely implementing the protocol does not make an independent operator an agent of the Operator. Nothing here removes responsibilities arising from the Operator's actual activities or mandatory law.
