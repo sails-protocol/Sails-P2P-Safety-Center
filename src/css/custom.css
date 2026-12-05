@@ -134,3 +134,6 @@ html:root[data-theme='dark'] {--sails-control-border:#8795a5;--sails-focus:#8bb8
 
 /* Long article titles need the full line on narrow phones. */
 @media(max-width:560px){.pagination-nav{grid-template-columns:minmax(0,1fr)}.pagination-nav__link--next{grid-column:1}}
+
+/* Inline editorial links must be distinguishable without relying on color (WCAG 1.4.1). */
+.theme-doc-markdown p a, .theme-doc-markdown li a {text-decoration:underline;text-underline-offset:.15em;}

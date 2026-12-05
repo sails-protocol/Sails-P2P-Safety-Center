@@ -42,3 +42,5 @@ jobs:
         run: node tests/accessibility-smoke.mjs
       - name: Verify legal previews and diagram accessibility
         run: node tests/legal-browser-smoke.mjs
+      - name: Verify privacy guide routes, diagram and accessibility
+        run: node tests/privacy-browser-smoke.mjs
