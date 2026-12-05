@@ -19,5 +19,17 @@
   },
   "link.item.label.Sails Protocol — code and technical documentation": {
     "message": "Sails Protocol — código y documentación técnica"
+  },
+  "link.title.Legal": {
+    "message": "Legal"
+  },
+  "link.item.label.Terms of Use": {
+    "message": "Términos de Uso"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Política de Privacidad"
+  },
+  "link.item.label.Risk Disclosure": {
+    "message": "Divulgación de Riesgos"
   }
 }
