@@ -3,4 +3,6 @@ import SafetyFlow from '../components/SafetyFlow';
 
 import LegalSettlementFlow from '../components/LegalSettlementFlow';
 
-export default {...MDXComponents, SafetyFlow, LegalSettlementFlow};
+import PrivacyDataFlow from '../components/PrivacyDataFlow';
+
+export default {...MDXComponents, SafetyFlow, LegalSettlementFlow, PrivacyDataFlow};

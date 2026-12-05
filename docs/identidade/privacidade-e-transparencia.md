@@ -1,5 +1,4 @@
 ---
-id: privacidade-e-transparencia
 title: "Privacy and data transparency"
 ---
 
@@ -12,6 +11,8 @@ This guide explains the reference implementation inspected on 2026-12-05. It is 
 1. **Your device:** the reference browser encrypts its identity and escrow private keys locally. Protect the passphrase and verified backups. An unlocked or compromised device can expose secrets; other wallets may implement storage differently.
 2. **The node:** public identity, reputation, offers, trades, payment instructions, messages, evidence and operational records may be needed for coordination. Public-key identity is pseudonymous, not anonymous.
 3. **Other parties and external services:** counterparties, authorized dispute reviewers, network services and evidence storage may receive relevant information. Public blockchain records can be copied and linked to other data. Independent nodes have their own practices.
+
+<PrivacyDataFlow />
 
 ## Messages and payments
 

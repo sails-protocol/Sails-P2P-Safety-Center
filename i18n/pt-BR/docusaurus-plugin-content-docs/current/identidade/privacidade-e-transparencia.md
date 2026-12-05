@@ -1,5 +1,4 @@
 ---
-id: privacidade-e-transparencia
 title: "Privacidade e transparência de dados"
 ---
 
@@ -12,6 +11,8 @@ Este guia explica a implementação de referência inspecionada em 05/12/2026. �
 1. **Seu dispositivo:** o navegador de referência cifra localmente as chaves privadas de identidade e escrow. Proteja a senha e backups verificados. Um aparelho desbloqueado ou comprometido pode expor segredos; outras carteiras podem armazenar chaves de modo diferente.
 2. **O nó:** identidade pública, reputação, ofertas, negociações, instruções de pagamento, mensagens, provas e registros operacionais podem ser necessários à coordenação. Identidade por chave pública é pseudônima, não anônima.
 3. **Outras partes e serviços externos:** contrapartes, responsáveis autorizados por disputas, serviços de rede e armazenamento de provas podem receber informações pertinentes. Registros públicos da blockchain podem ser copiados e correlacionados. Nós independentes têm suas próprias práticas.
+
+<PrivacyDataFlow />
 
 ## Mensagens e pagamentos
 
