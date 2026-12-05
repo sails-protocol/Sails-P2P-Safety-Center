@@ -40,3 +40,5 @@ jobs:
         run: node tests/search-browser-smoke.mjs
       - name: Audit localized pages against WCAG 2.1 A and AA rules
         run: node tests/accessibility-smoke.mjs
+      - name: Verify legal previews and diagram accessibility
+        run: node tests/legal-browser-smoke.mjs

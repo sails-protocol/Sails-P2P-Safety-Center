@@ -1,0 +1,6 @@
+.flow {max-width: 650px; margin: 1.5rem auto; text-align: center; font-size: .9rem; line-height: 1.5;}
+.node {padding: .75rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 8px; background: var(--ifm-background-surface-color); overflow-wrap: anywhere;}
+.decision {font-weight: 700; border-color: var(--ifm-color-primary);}
+.arrow,.edge {padding: .4rem; color: var(--ifm-color-emphasis-700); overflow-wrap: anywhere;}
+.branches {display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:.75rem; align-items:start;}
+@media print {.flow {break-inside:avoid;}}
