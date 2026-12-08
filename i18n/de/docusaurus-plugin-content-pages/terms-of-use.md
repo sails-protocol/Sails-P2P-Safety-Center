@@ -2,7 +2,7 @@
 title: "Nutzungsbedingungen — von Sails betriebene Oberflächen"
 ---
 
-**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Öffentlicher Entwurf ausschließlich zur Information und Prüfung; keine verbindlichen Bedingungen und keine wirksame Datenschutzerklärung. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
+**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Diese Nutzungsbedingungen sind ein öffentlicher Entwurf ausschließlich zur Information und Prüfung. Noch nicht in Kraft. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
 
 **Prüfkandidat v0.7 — nicht in Kraft.** Datum des Inkrafttretens: [ausstehend]. Betreiber: [eingetragener Firmenname, Gerichtsbarkeit, Anschrift und Kontakt ausstehend]. Diese Felder müssen vor dem Inkrafttreten ausgefüllt werden.
 

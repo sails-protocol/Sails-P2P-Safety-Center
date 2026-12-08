@@ -2,7 +2,7 @@
 title: "Risikohinweise — von Sails betriebene Oberflächen"
 ---
 
-**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Öffentlicher Entwurf ausschließlich zur Information und Prüfung; keine verbindlichen Bedingungen und keine wirksame Datenschutzerklärung. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
+**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Dieser Risikohinweis ist ein öffentlicher Entwurf ausschließlich zur Information und Prüfung. Noch nicht in Kraft. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
 
 **Prüfkandidat v0.7 — nicht in Kraft.** Gilt nur für Dienste, die der benannte Betreiber tatsächlich anbietet. Dieses Dokument ergänzt die Nutzungsbedingungen, die Datenschutzerklärung und zwingende gesetzliche Schutzvorschriften und ersetzt sie nicht.
 

@@ -2,7 +2,7 @@
 title: "Divulgação de Riscos — Interfaces operadas pelo Sails"
 ---
 
-**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Minuta pública para informação e revisão; não constitui termos vinculantes nem política de privacidade vigente. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
+**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Este Aviso de Riscos é uma minuta pública apenas para informação e revisão. Ainda não está em vigor. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
 
 **Candidato à revisão v0.7 — não vigente.** Aplica-se somente aos serviços efetivamente oferecidos pelo operador identificado. Complementa, sem substituir, os Termos de Uso, a Política de Privacidade ou as proteções legais obrigatórias.
 

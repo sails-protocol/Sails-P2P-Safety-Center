@@ -2,7 +2,7 @@
 title: "Política de Privacidad — Interfaces operadas por Sails"
 ---
 
-**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. Borrador público para información y revisión; no constituye términos vinculantes ni política de privacidad vigente. No se solicita aceptación. La revisión jurídica y los datos del operador siguen pendientes.**
+**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. Esta Política de Privacidad es un borrador público solo para información y revisión. Todavía no está en vigor. No se solicita aceptación. La revisión jurídica y los datos del operador siguen pendientes.**
 
 **Candidato a revisión v0.7 — no vigente.** Responsable del tratamiento: [razón social, domicilio, jurisdicción y contacto de privacidad pendientes]. Fecha de vigencia: [pendiente]. Este aviso debe conciliarse con el despliegue efectivo antes de su vigencia.
 

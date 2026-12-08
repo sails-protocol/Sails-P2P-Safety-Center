@@ -2,7 +2,7 @@
 title: "Datenschutzerklärung — von Sails betriebene Oberflächen"
 ---
 
-**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Öffentlicher Entwurf ausschließlich zur Information und Prüfung; keine verbindlichen Bedingungen und keine wirksame Datenschutzerklärung. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
+**VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT. Diese Datenschutzerklärung ist ein öffentlicher Entwurf ausschließlich zur Information und Prüfung. Noch nicht in Kraft. Es wird keine Zustimmung verlangt. Die rechtliche Prüfung und die Angaben zum Betreiber stehen noch aus.**
 
 **Prüfkandidat v0.7 — nicht in Kraft.** Verantwortlicher: [eingetragener Firmenname, Anschrift, Gerichtsbarkeit und Datenschutzkontakt ausstehend]. Datum des Inkrafttretens: [ausstehend]. Diese Erklärung muss vor dem Inkrafttreten mit der tatsächlichen Bereitstellung abgeglichen werden.
 

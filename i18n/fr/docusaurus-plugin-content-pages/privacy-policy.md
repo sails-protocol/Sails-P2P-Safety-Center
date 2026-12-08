@@ -2,7 +2,7 @@
 title: "Politique de confidentialité — interfaces exploitées par Sails"
 ---
 
-**APERÇU POUR EXAMEN — NON EN VIGUEUR. Projet public destiné uniquement à l’information et à l’examen ; il ne constitue ni des conditions contraignantes ni un avis de confidentialité applicable. Aucune acceptation n’est demandée. L’examen juridique et les informations sur l’opérateur restent en attente.**
+**APERÇU POUR EXAMEN — NON EN VIGUEUR. Cette Politique de confidentialité est un projet public destiné uniquement à l’information et à l’examen. Pas encore en vigueur. Aucune acceptation n’est demandée. L’examen juridique et les informations sur l’opérateur restent en attente.**
 
 **Version candidate à l’examen v0.7 — non en vigueur.** Responsable du traitement : [dénomination sociale enregistrée, adresse, juridiction et contact confidentialité en attente]. Date d’entrée en vigueur : [en attente]. Le présent avis doit être mis en cohérence avec le déploiement réel avant son entrée en vigueur.
 

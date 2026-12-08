@@ -2,7 +2,7 @@
 title: "Política de Privacidade — Interfaces operadas pelo Sails"
 ---
 
-**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Minuta pública para informação e revisão; não constitui termos vinculantes nem política de privacidade vigente. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
+**PRÉVIA PARA REVISÃO — NÃO VIGENTE. Esta Política de Privacidade é uma minuta pública apenas para informação e revisão. Ainda não está em vigor. Não se solicita aceitação. Revisão jurídica e dados do operador permanecem pendentes.**
 
 **Candidato à revisão v0.7 — não vigente.** Controlador: [razão social, endereço, jurisdição e contato de privacidade pendentes]. Data de vigência: [pendente]. Este aviso deve ser reconciliado com a implantação efetiva antes da vigência.
 

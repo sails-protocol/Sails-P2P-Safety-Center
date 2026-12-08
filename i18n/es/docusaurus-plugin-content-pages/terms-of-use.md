@@ -2,7 +2,7 @@
 title: "Términos de Uso — Interfaces operadas por Sails"
 ---
 
-**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. Borrador público para información y revisión; no constituye términos vinculantes ni política de privacidad vigente. No se solicita aceptación. La revisión jurídica y los datos del operador siguen pendientes.**
+**VISTA PREVIA PARA REVISIÓN — NO VIGENTE. Estos Términos de Uso son un borrador público solo para información y revisión. Todavía no están en vigor. No se solicita aceptación. La revisión jurídica y los datos del operador siguen pendientes.**
 
 **Candidato a revisión v0.7 — no vigente.** Fecha de vigencia: [pendiente]. Operador: [razón social, jurisdicción, domicilio y contacto pendientes]. Estos campos deben completarse antes de la vigencia.
 

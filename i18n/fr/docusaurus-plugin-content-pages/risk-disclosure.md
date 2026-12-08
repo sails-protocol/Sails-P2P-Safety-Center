@@ -2,7 +2,7 @@
 title: "Information sur les risques — interfaces exploitées par Sails"
 ---
 
-**APERÇU POUR EXAMEN — NON EN VIGUEUR. Projet public destiné uniquement à l’information et à l’examen ; il ne constitue ni des conditions contraignantes ni un avis de confidentialité applicable. Aucune acceptation n’est demandée. L’examen juridique et les informations sur l’opérateur restent en attente.**
+**APERÇU POUR EXAMEN — NON EN VIGUEUR. Cette Information sur les risques est un projet public destiné uniquement à l’information et à l’examen. Pas encore en vigueur. Aucune acceptation n’est demandée. L’examen juridique et les informations sur l’opérateur restent en attente.**
 
 **Version candidate à l’examen v0.7 — non en vigueur.** S’applique uniquement aux services réellement proposés par l’opérateur identifié. Le présent document complète, sans les remplacer, les Conditions d’utilisation, la Politique de confidentialité et les protections légales impératives.
 
