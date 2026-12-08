@@ -21,8 +21,13 @@ jobs:
         run: npm run build
       - name: Install browser test runtime
         run: |
-          npm install --no-save --package-lock=false playwright @axe-core/playwright
-          npx playwright install --with-deps chromium
+          tools_dir="$RUNNER_TEMP/safety-browser-tools"
+          mkdir -p "$tools_dir" node_modules/@axe-core
+          # Keep test tooling separate from the locked Docusaurus dependency tree.
+          npm install --prefix "$tools_dir" --no-save --package-lock=false --no-audit --no-fund playwright @axe-core/playwright
+          ln -s "$tools_dir/node_modules/playwright" node_modules/playwright
+          ln -s "$tools_dir/node_modules/@axe-core/playwright" node_modules/@axe-core/playwright
+          "$tools_dir/node_modules/.bin/playwright" install --with-deps chromium
       - name: Serve built site under production base path
         run: |
           mkdir -p public
