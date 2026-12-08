@@ -2,7 +2,7 @@
 title: "Risk disclosure — Sails-operated interfaces"
 ---
 
-**REVIEW PREVIEW — NOT EFFECTIVE. Public draft for information and review only; not binding terms or an operative privacy notice. No acceptance is requested. Legal review and operator details remain pending.**
+**REVIEW PREVIEW — NOT EFFECTIVE. This Risk Disclosure is a public draft for information and review only. It is not yet in effect. No acceptance is requested. Legal review and operator details remain pending.**
 
 **Review candidate v0.7 — not effective.** Applies only to services actually offered by the identified operator. This document supplements, and does not replace, the Terms of Use, Privacy Policy or mandatory legal protections.
 
