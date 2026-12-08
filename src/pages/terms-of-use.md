@@ -2,12 +2,12 @@
 title: "Terms of Use — Sails-operated interfaces"
 ---
 
-**REVIEW PREVIEW — NOT EFFECTIVE. Public draft for information and review only; not binding terms or an operative privacy notice. No acceptance is requested. Legal review and operator details remain pending.**
+**REVIEW PREVIEW — NOT EFFECTIVE. This Terms of Use is a public draft for information and review only. It is not yet in effect. No acceptance is requested. Legal review and operator details remain pending.**
 
 **Review candidate v0.7 — not effective.** Effective date: [pending]. Operator: [registered legal name, jurisdiction, address and contact pending]. These fields must be completed before effectiveness.
 
 ## 1. Scope and acceptance
-These Terms govern the websites, applications and related services identified as operated by the entity named above (the Operator). By accepting these Terms and using those services, you agree to their applicable conditions. The open-source Sails Protocol and SDK are separately governed by their repository licenses. Independent deployments, nodes, wallets and interfaces may have their own terms. Merely implementing the protocol does not make an independent operator an agent of the Operator. Nothing here removes responsibilities arising from the Operator's actual activities or mandatory law.
+These Terms govern the websites, applications and related services identified as operated by the entity named above (the Operator). Once these Terms take effect, the applicable conditions will govern use of those services. The open-source Sails Protocol and SDK are separately governed by their repository licenses. Independent deployments, nodes, wallets and interfaces may have their own terms. Merely implementing the protocol does not make an independent operator an agent of the Operator. Nothing here removes responsibilities arising from the Operator's actual activities or mandatory law.
 
 ## 2. Eligibility and permitted use
 You must have legal capacity to contract and be at least 18 years old, or the higher age required by applicable law (subject to final jurisdictional review). Use the services only where lawful and available. Do not circumvent applicable access restrictions or use the services for fraud, theft, money laundering, prohibited sanctions-related transactions, impersonation, manipulation, unauthorized access or interference with other users. Applicable territorial restrictions and any required verification must be communicated before access or trading. These obligations do not transfer the Operator's own legal duties to you.
