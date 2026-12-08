@@ -81,7 +81,7 @@ for (const locale of config.i18n.locales) {
     const html = fs.readFileSync(page, 'utf8');
     requireCondition(html.includes('incident-scenario'), `Incident decision selector missing: ${locale}`);
     requireCondition(html.includes('<label for="incident-scenario">'), `Incident selector missing associated label: ${locale}`);
-    requireCondition(html.includes('Educational guidance only') || html.includes('Orientação educativa') || html.includes('Orientación educativa'), `Incident safety disclaimer missing: ${locale}`);
+    requireCondition(html.includes('Educational guidance only') || html.includes('Orientação educativa') || html.includes('Orientación educativa') || html.includes('Conseils éducatifs uniquement') || html.includes('Nur zu Bildungszwecken'), `Incident safety disclaimer missing: ${locale}`);
   }
   const homePath = config.baseUrl + relative;
   const home = resolvePage(homePath);

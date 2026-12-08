@@ -10,7 +10,7 @@ const config = {
   projectName: 'Sails-P2P-Safety-Center',
   trailingSlash: false,
   onBrokenLinks: 'throw',
-  i18n: {defaultLocale: 'en', locales: ['en', 'pt-BR', 'es'], localeConfigs: {en: {label: 'English'}, 'pt-BR': {label: 'Português'}, es: {label: 'Español'}}},
+  i18n: {defaultLocale: 'en', locales: ['en', 'pt-BR', 'es', 'fr', 'de'], localeConfigs: {en: {label: 'English'}, 'pt-BR': {label: 'Português'}, es: {label: 'Español'}, fr: {label: 'Français'}, de: {label: 'Deutsch'}}},
   presets: [['classic', {
     docs: {routeBasePath: 'guides', sidebarPath: './sidebars.js'},
     blog: false,
@@ -18,9 +18,9 @@ const config = {
   }]],
   themeConfig: {
     navbar: {title: 'Sails Safety Center', items: [
-      {to: '/', label: 'Home', position: 'left', activeBaseRegex: '^/Sails-P2P-Safety-Center(?:/(?:pt-BR|es))?/?$'},
+      {to: '/', label: 'Home', position: 'left', activeBaseRegex: '^/Sails-P2P-Safety-Center(?:/(?:pt-BR|es|fr|de))?/?$'},
       {type: 'docSidebar', sidebarId: 'safetySidebar', position: 'left', label: 'Guides'},
-      {to: '/search', label: 'Pesquisa', position: 'right', className: 'navbar-search-icon', 'aria-label': 'Pesquisa'},
+      {to: '/search', label: 'Search', position: 'right', className: 'navbar-search-icon'},
       {type: 'localeDropdown', position: 'right'},
       {href: 'https://github.com/sails-protocol/Sails-P2P-Safety-Center', label: 'GitHub', position: 'right'}
     ]},

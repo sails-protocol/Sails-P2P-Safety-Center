@@ -1,0 +1,11 @@
+{
+  "item.label.Home": {
+    "message": "Accueil"
+  },
+  "item.label.Guides": {
+    "message": "Guides"
+  },
+  "item.label.Search": {
+    "message": "Rechercher"
+  }
+}

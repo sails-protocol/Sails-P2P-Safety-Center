@@ -2,7 +2,7 @@ import {chromium} from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 const base=process.env.SAFETY_BASE_URL || 'http://127.0.0.1:4173/Sails-P2P-Safety-Center';
-const locales=[['','Privacy and data transparency','Your device'],['/pt-BR','Privacidade e transparência de dados','Seu dispositivo'],['/es','Privacidad y transparencia de datos','Su dispositivo']];
+const locales=[['','Privacy and data transparency','Your device'],['/pt-BR','Privacidade e transparência de dados','Seu dispositivo'],['/es','Privacidad y transparencia de datos','Su dispositivo'],['/fr','Confidentialité et transparence des données','Votre appareil'],['/de','Datenschutz und Datentransparenz','Dein Gerät']];
 const browser=await chromium.launch({headless:true});
 let checks=0;
 try {
@@ -19,7 +19,7 @@ try {
   assert.equal(await flow.getAttribute('aria-hidden'),'true');
   assert.ok((await flow.innerText()).includes(device),url);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true,url+' overflow');
-  const link=page.locator('main a').filter({hasText:/Privacy Policy|Política de Privacidade|Política de Privacidad/});
+  const link=page.locator('main a').filter({hasText:/Privacy Policy|Política de Privacidade|Política de Privacidad|Politique de confidentialité|Datenschutzerklärung/});
   assert.equal(await link.count(),1,url+' privacy link');
   const href=await link.getAttribute('href');
   assert.equal(new URL(href,url).pathname,new URL(base).pathname+prefix+'/privacy-policy',url+' locale privacy link');

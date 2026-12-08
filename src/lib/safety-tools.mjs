@@ -1,8 +1,8 @@
-const locales = ['en','pt-BR','es'];
+const locales = ['en','pt-BR','es','fr','de'];
 const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
 function language(value, fallback) {
  const locale=value??fallback;
- if(!locales.includes(locale))throw new Error('Unsupported locale. Use en, pt-BR or es.');
+ if(!locales.includes(locale))throw new Error('Unsupported locale. Use en, pt-BR, es, fr or de.');
  return locale;
 }
 export function createSafetyTools(loadCatalogue, defaultLocale='en') {

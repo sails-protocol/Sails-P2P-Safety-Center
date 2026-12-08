@@ -75,6 +75,52 @@ const translations = {
       ['Operaciones profesionales', 'Listas, conciliación y respuesta a incidentes.', '/guides/operacoes/checklist-antes-de-negociar'],
       ['Empieza aquí', 'Conoce los límites del portal y las precauciones básicas.', '/guides/']
     ]
+  },
+  fr: {
+    aiKicker: 'SAVOIR OUVERT',
+    title: 'La sécurité commence avant la transaction.',
+    lead: 'Apprenez à reconnaître les arnaques, à vérifier les paiements et à conserver les preuves. Des conseils pratiques pour des décisions plus sûres en pair-à-pair.',
+    explore: 'Explorer les guides', payment: 'Paiements de tiers',
+    quickLabel: 'Une base de connaissances pratique sur la sécurité', urgent: 'Si quelque chose semble anormal', urgentBody: 'Suspendez la transaction. Vérifiez les coordonnées de paiement par des canaux de confiance et conservez les preuves pertinentes.', readGuide: 'Lire le guide', aiTitle: 'Clair pour les personnes. Structuré pour l’IA.', aiBody: 'Les guides présentent explicitement des scénarios, des signaux d’alerte, des actions et des limites. Les systèmes d’IA trouvent les liens canoniques et les limites d’interprétation dans notre index lisible par machine.', aiLink: 'Index de lecture pour l’IA',
+    checks: ['Vérifiez le bénéficiaire', 'Méfiez-vous de la pression', 'Conservez les preuves'],
+    pathsTitle: 'Que s’est-il passé ?', pathsIntro: 'Choisissez une situation pour accéder à la première étape la plus pertinente.', paths: [['J’ai reçu un reçu de paiement', 'Vérifiez le paiement de manière indépendante avant de libérer les actifs.', '/guides/fraudes/comprovantes-falsos'], ['Le destinataire du paiement a changé', 'Vérifiez le bénéficiaire réel et arrêtez-vous si les instructions se contredisent.', '/guides/pagamentos/destinatario-divergente'], ['Un litige a commencé', 'Conservez les documents originaux et suivez la procédure autorisée.', '/guides/operacoes/gestao-de-evidencias'], ['Je fais du P2P à titre professionnel', 'Suivez une méthode répétable avant la transaction et pour le rapprochement.', '/guides/operacoes/checklist-antes-de-negociar']],
+    incidentCta: 'Obtenir de l’aide pour choisir une mesure de sécurité',
+    audienceTitle: 'Choisissez votre parcours de sécurité', audiences: [['Je débute en P2P', 'Une liste de contrôle pas à pas avant d’envoyer de l’argent ou de libérer des cryptoactifs.', '/guides/decisao-segura-p2p'], ['Je suis commerçant', 'Rapprochez les paiements, protégez les données des clients et documentez les exceptions.', '/guides/operacoes/conciliacao-de-pagamentos'], ['Je suis arbitre', 'Comprenez l’impartialité, les preuves et les limites des décisions de litige.', '/guides/seguranca-arbitragem']],
+    heading: 'Trouvez le guide adapté à votre situation',
+    subheading: 'Comprenez les signaux d’alerte, les risques et les prochaines étapes avant d’agir.',
+    notice: 'Important :', noticeBody: 'Ce portail fournit des conseils éducatifs. Il ne vérifie pas les comptes bancaires, ne remplace pas les canaux officiels de litige et ne promet pas la récupération des fonds.',
+    topics: [
+      ['Arnaques et hameçonnage', 'Repérez les tactiques de pression, les faux liens et les demandes suspectes.', '/guides/fraudes/pressao-e-phishing'],
+      ['Paiements', 'Vérifiez les destinataires et comprenez les risques des paiements de tiers.', '/guides/pagamentos/terceiros'],
+      ['Escrow et transactions', 'Découvrez ce que l’escrow de cryptoactifs peut et ne peut pas protéger.', '/guides/negociacoes/limites-do-escrow'],
+      ['Litiges et preuves', 'Sachez quels documents conserver et comment protéger les données sensibles.', '/guides/disputas/preservar-evidencias'],
+      ['Identité et confidentialité', 'Réagissez à un compte potentiellement compromis.', '/guides/identidade/conta-comprometida'],
+      ['Opérations professionnelles', 'Listes de contrôle, rapprochement et réponse aux incidents pour les traders actifs.', '/guides/operacoes/checklist-antes-de-negociar'],
+      ['Commencez ici', 'Comprenez les limites du portail et les précautions de base.', '/guides/']
+    ]
+  },
+  de: {
+    aiKicker: 'OFFENES WISSEN',
+    title: 'Sicherheit beginnt vor dem Trade.',
+    lead: 'Lerne, Betrug zu erkennen, Zahlungen zu überprüfen und Nachweise zu sichern. Praktische Orientierung für sicherere Peer-to-Peer-Entscheidungen.',
+    explore: 'Leitfäden ansehen', payment: 'Zahlungen durch oder an Dritte',
+    quickLabel: 'Eine praktische Wissensbasis zur Sicherheit', urgent: 'Wenn etwas nicht stimmt', urgentBody: 'Pausiere den Trade. Prüfe die Zahlungsdaten über vertrauenswürdige Kanäle und sichere relevante Nachweise.', readGuide: 'Leitfaden lesen', aiTitle: 'Klar für Menschen. Strukturiert für KI.', aiBody: 'Die Leitfäden nennen ausdrücklich Szenarien, Warnzeichen, Maßnahmen und Grenzen. KI-Systeme finden kanonische Links und Auslegungsgrenzen in unserem maschinenlesbaren Index.', aiLink: 'Leseindex für KI',
+    checks: ['Prüfe den Empfänger', 'Achte auf Druck', 'Sichere Nachweise'],
+    pathsTitle: 'Was ist passiert?', pathsIntro: 'Wähle eine Situation, um zum wichtigsten ersten Schritt zu gelangen.', paths: [['Ich habe einen Zahlungsbeleg erhalten', 'Überprüfe die Zahlung unabhängig, bevor du Assets freigibst.', '/guides/fraudes/comprovantes-falsos'], ['Der Zahlungsempfänger hat sich geändert', 'Prüfe den tatsächlichen Begünstigten und brich ab, wenn sich Anweisungen widersprechen.', '/guides/pagamentos/destinatario-divergente'], ['Ein Streitfall hat begonnen', 'Sichere die Originalunterlagen und nutze das autorisierte Verfahren.', '/guides/operacoes/gestao-de-evidencias'], ['Ich handle P2P professionell', 'Folge einem wiederholbaren Ablauf für die Prüfung vor dem Trade und den Zahlungsabgleich.', '/guides/operacoes/checklist-antes-de-negociar']],
+    incidentCta: 'Hilfe bei der Wahl eines Sicherheitsschritts',
+    audienceTitle: 'Wähle deinen Sicherheitsweg', audiences: [['Ich bin neu im P2P', 'Eine Schritt-für-Schritt-Checkliste, bevor du Geld sendest oder Kryptowährung freigibst.', '/guides/decisao-segura-p2p'], ['Ich bin Händler', 'Gleiche Zahlungen ab, schütze Kundendaten und dokumentiere Ausnahmen.', '/guides/operacoes/conciliacao-de-pagamentos'], ['Ich bin Schiedsperson', 'Verstehe Unparteilichkeit, Nachweise und die Grenzen von Streitfallentscheidungen.', '/guides/seguranca-arbitragem']],
+    heading: 'Finde den Leitfaden für deine Situation',
+    subheading: 'Verstehe Warnzeichen, Risiken und nächste Schritte, bevor du handelst.',
+    notice: 'Wichtig:', noticeBody: 'Dieses Portal bietet Orientierung zu Bildungszwecken. Es prüft keine Bankkonten, ersetzt keine offiziellen Streitfallkanäle und verspricht keine Rückerlangung von Geldern.',
+    topics: [
+      ['Betrug und Phishing', 'Erkenne Drucktaktiken, gefälschte Links und verdächtige Anfragen.', '/guides/fraudes/pressao-e-phishing'],
+      ['Zahlungen', 'Prüfe Empfänger und verstehe die Risiken von Zahlungen durch oder an Dritte.', '/guides/pagamentos/terceiros'],
+      ['Escrow und Trades', 'Erfahre, was Krypto-Escrow schützen kann und was nicht.', '/guides/negociacoes/limites-do-escrow'],
+      ['Streitfälle und Nachweise', 'Wisse, welche Unterlagen du aufbewahren und wie du sensible Daten schützen solltest.', '/guides/disputas/preservar-evidencias'],
+      ['Identität und Datenschutz', 'Reagiere auf den Verdacht eines kompromittierten Kontos.', '/guides/identidade/conta-comprometida'],
+      ['Professionelle Abläufe', 'Checklisten, Zahlungsabgleich und Reaktion auf Vorfälle für aktive Trader.', '/guides/operacoes/checklist-antes-de-negociar'],
+      ['Hier starten', 'Verstehe die Grenzen des Portals und grundlegende Vorsichtsmaßnahmen.', '/guides/']
+    ]
   }
 };
 
@@ -85,7 +131,9 @@ export default function Home() {
   const editorial = {
     en: {brand:'SAILS / SAFETY CENTER', kicker:'P2P SAFETY LIBRARY', section:'Start with your situation', library:'Browse the knowledge base', libraryDesc:'Focused guidance, organized by the risks you need to understand.', note:'Before you proceed', resources:'Resources and transparency', resourceLabel:'Machine-readable guide index', view:'Open guide'},
     'pt-BR': {brand:'SAILS / CENTRO DE SEGURANÇA', kicker:'BIBLIOTECA DE SEGURANÇA P2P', section:'Comece pela sua situação', library:'Biblioteca de segurança', libraryDesc:'Orientações organizadas pelos riscos que você precisa compreender.', note:'Antes de continuar', resources:'Recursos e transparência', resourceLabel:'Índice de guias para sistemas de IA', view:'Abrir guia'},
-    es: {brand:'SAILS / CENTRO DE SEGURIDAD', kicker:'BIBLIOTECA DE SEGURIDAD P2P', section:'Empieza por tu situación', library:'Biblioteca de seguridad', libraryDesc:'Guías organizadas por los riesgos que necesitas comprender.', note:'Antes de continuar', resources:'Recursos y transparencia', resourceLabel:'Índice de guías para sistemas de IA', view:'Abrir guía'}
+    es: {brand:'SAILS / CENTRO DE SEGURIDAD', kicker:'BIBLIOTECA DE SEGURIDAD P2P', section:'Empieza por tu situación', library:'Biblioteca de seguridad', libraryDesc:'Guías organizadas por los riesgos que necesitas comprender.', note:'Antes de continuar', resources:'Recursos y transparencia', resourceLabel:'Índice de guías para sistemas de IA', view:'Abrir guía'},
+    fr: {brand:'SAILS / CENTRE DE SÉCURITÉ', kicker:'BIBLIOTHÈQUE DE SÉCURITÉ P2P', section:'Commencez par votre situation', library:'Parcourir la base de connaissances', libraryDesc:'Des conseils ciblés, organisés selon les risques que vous devez comprendre.', note:'Avant de continuer', resources:'Ressources et transparence', resourceLabel:'Index des guides lisible par machine', view:'Ouvrir le guide'},
+    de: {brand:'SAILS / SICHERHEITSZENTRUM', kicker:'P2P-SICHERHEITSBIBLIOTHEK', section:'Beginne mit deiner Situation', library:'Wissensbasis durchsuchen', libraryDesc:'Gezielte Orientierung, geordnet nach den Risiken, die du verstehen musst.', note:'Bevor du fortfährst', resources:'Ressourcen und Transparenz', resourceLabel:'Maschinenlesbarer Leitfadenindex', view:'Leitfaden öffnen'}
   }[i18n.currentLocale] || {
     brand:'SAILS / SAFETY CENTER', kicker:'P2P SAFETY LIBRARY', section:'Start with your situation', library:'Browse the knowledge base', libraryDesc:'Focused guidance, organized by the risks you need to understand.', note:'Before you proceed', resources:'Resources and transparency', resourceLabel:'Machine-readable guide index', view:'Open guide'
   };

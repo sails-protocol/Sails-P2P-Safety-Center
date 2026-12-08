@@ -1,6 +1,6 @@
 {
   "name": "Sails P2P Safety Center",
-  "purpose": "Read-only access to public educational guides in en, pt-BR and es.",
+  "purpose": "Read-only access to public educational guides in en, pt-BR, es, fr and de.",
   "registration": "document.modelContext.registerTool",
   "availability": "Registered in supported browser contexts. WebMCP is experimental; this metadata file is documentation, not an MCP server or a browser registration mechanism.",
   "tools": ["search_safety_guides", "read_safety_guide", "get_safety_portal_scope"],

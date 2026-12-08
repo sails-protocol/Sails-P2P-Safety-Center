@@ -6,6 +6,8 @@ const locales = [
   {prefix: '', title: 'Something went wrong', options: ['receipt', 'recipient', 'dispute', 'pressure']},
   {prefix: '/pt-BR', title: 'Algo deu errado', options: ['receipt', 'recipient', 'dispute', 'pressure']},
   {prefix: '/es', title: '¿Algo salió mal', options: ['receipt', 'recipient', 'dispute', 'pressure']},
+  {prefix: '/fr', title: 'Un problème dans une transaction', options: ['receipt', 'recipient', 'dispute', 'pressure']},
+  {prefix: '/de', title: 'Ist bei einem P2P-Trade', options: ['receipt', 'recipient', 'dispute', 'pressure']},
 ];
 const browser = await chromium.launch({headless: true});
 let checks = 0;

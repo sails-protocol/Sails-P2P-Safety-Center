@@ -4,5 +4,8 @@
   },
   "item.label.Guides": {
     "message": "Guias"
+  },
+  "item.label.Search": {
+    "message": "Pesquisa"
   }
 }

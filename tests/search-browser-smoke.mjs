@@ -5,7 +5,9 @@ const base = process.env.SAFETY_BASE_URL || 'http://127.0.0.1:4173/Sails-P2P-Saf
 const locales = [
   {prefix:'', label:'Search guides', empty:'No results found', error:'Search index unavailable', loading:'Loading guides…'},
   {prefix:'/pt-BR', label:'Buscar guias', empty:'Nenhum resultado encontrado', error:'A pesquisa está indisponível', loading:'Carregando guias…'},
-  {prefix:'/es', label:'Buscar guías', empty:'No se encontraron resultados', error:'La búsqueda no está disponible', loading:'Cargando guías…'}
+  {prefix:'/es', label:'Buscar guías', empty:'No se encontraron resultados', error:'La búsqueda no está disponible', loading:'Cargando guías…'},
+  {prefix:'/fr', label:'Rechercher des guides', empty:'Aucun résultat trouvé', error:'L’index de recherche est indisponible', loading:'Chargement des guides…'},
+  {prefix:'/de', label:'Leitfäden durchsuchen', empty:'Keine Ergebnisse gefunden', error:'Der Suchindex ist nicht verfügbar', loading:'Leitfäden werden geladen…'}
 ];
 const browser = await chromium.launch({headless:true});
 let checks = 0;
@@ -82,7 +84,7 @@ try {
     await matchContext.close();
 
   }
-  console.log(JSON.stringify({status:'PASS',checks,locales:3,scenarios:['results','no-results','index-failure','loading','title-match','content-match']}));
+  console.log(JSON.stringify({status:'PASS',checks,locales:locales.length,scenarios:['results','no-results','index-failure','loading','title-match','content-match']}));
 } finally {
   await browser.close();
 }

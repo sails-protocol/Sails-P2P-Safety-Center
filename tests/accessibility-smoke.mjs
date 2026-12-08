@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 
 const base = process.env.SAFETY_BASE_URL || 'http://127.0.0.1:4173/Sails-P2P-Safety-Center';
-const locales = ['', '/pt-BR', '/es'];
+const locales = ['', '/pt-BR', '/es', '/fr', '/de'];
 const browser = await chromium.launch({headless: true});
 let checks = 0;
 try {
@@ -24,7 +24,7 @@ try {
       await context.close();
     }
   }
-  console.log(JSON.stringify({status:'PASS',tool:'axe-core',checks,locales:3,pages:['/','/incident']}));
+  console.log(JSON.stringify({status:'PASS',tool:'axe-core',checks,locales:locales.length,pages:['/','/incident']}));
 } finally {
   await browser.close();
 }

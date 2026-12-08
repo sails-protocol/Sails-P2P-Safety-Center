@@ -2,7 +2,7 @@ import {chromium} from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 const base=process.env.SAFETY_BASE_URL || 'http://127.0.0.1:4173/Sails-P2P-Safety-Center';
-const locales=[{prefix:'',marker:'REVIEW PREVIEW',auth:'Required settlement authorization',pending:'Pending / recovery / unresolved'}, {prefix:'/pt-BR',marker:'PRÉVIA PARA REVISÃO',auth:'Autorização de liquidação exigida',pending:'Pendente / recuperação / não resolvido'}, {prefix:'/es',marker:'VISTA PREVIA PARA REVISIÓN',auth:'Autorización de liquidación exigida',pending:'Pendiente / recuperación / no resuelto'}];
+const locales=[{prefix:'',marker:'REVIEW PREVIEW',auth:'Required settlement authorization',pending:'Pending / recovery / unresolved'}, {prefix:'/pt-BR',marker:'PRÉVIA PARA REVISÃO',auth:'Autorização de liquidação exigida',pending:'Pendente / recuperação / não resolvido'}, {prefix:'/es',marker:'VISTA PREVIA PARA REVISIÓN',auth:'Autorización de liquidación exigida',pending:'Pendiente / recuperación / no resuelto'}, {prefix:'/fr',marker:'APERÇU POUR EXAMEN',auth:'Autorisation de règlement requise',pending:'En attente / récupération / non résolu',alt:'Alternative textuelle\u00a0:'}, {prefix:'/de',marker:'VORSCHAU ZUR PRÜFUNG',auth:'Erforderliche Autorisierung der Abwicklung',pending:'Ausstehend / Wiederherstellung / ungeklärt',alt:'Textalternative:'}];
 const slugs=['terms-of-use','privacy-policy','risk-disclosure'];
 const browser=await chromium.launch({headless:true});
 let checks=0;
@@ -25,7 +25,7 @@ try {
     assert.ok((await flow.innerText()).includes(locale.auth),url+' missing authorization');
     assert.ok((await flow.innerText()).includes(locale.pending),url+' missing unresolved outcome');
     assert.equal(await flow.getAttribute('aria-hidden'),'true');
-    assert.ok((await page.locator('main').innerText()).includes(locale.prefix?'Alternativa textual:':'Text alternative:'),url+' missing text alternative');
+    assert.ok((await page.locator('main').innerText()).includes(locale.alt??(locale.prefix?'Alternativa textual:':'Text alternative:')),url+' missing text alternative');
    }
    const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
    assert.deepEqual(results.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),[],url+' accessibility violations');
@@ -33,5 +33,5 @@ try {
   }
   await context.close();
  }
- console.log(JSON.stringify({status:'PASS',checks,locales:3,viewports:2,themes:2}));
+ console.log(JSON.stringify({status:'PASS',checks,locales:locales.length,viewports:2,themes:2}));
 } finally {await browser.close();}

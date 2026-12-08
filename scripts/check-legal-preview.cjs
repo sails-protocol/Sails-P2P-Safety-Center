@@ -4,9 +4,9 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const config = require('../docusaurus.config');
-const locales = ['en', 'pt-BR', 'es'];
+const locales = ['en', 'pt-BR', 'es', 'fr', 'de'];
 const slugs = ['terms-of-use', 'privacy-policy', 'risk-disclosure'];
-const markers = {en:'REVIEW PREVIEW — NOT EFFECTIVE', 'pt-BR':'PRÉVIA PARA REVISÃO — NÃO VIGENTE', es:'VISTA PREVIA PARA REVISIÓN — NO VIGENTE'};
+const markers = {en:'REVIEW PREVIEW — NOT EFFECTIVE', 'pt-BR':'PRÉVIA PARA REVISÃO — NÃO VIGENTE', es:'VISTA PREVIA PARA REVISIÓN — NO VIGENTE', fr:'APERÇU POUR EXAMEN — NON EN VIGUEUR', de:'VORSCHAU ZUR PRÜFUNG — NICHT IN KRAFT'};
 for (const locale of locales) {
   const prefix = locale === 'en' ? '' : locale + '/';
   for (const slug of slugs) {
@@ -21,4 +21,4 @@ for (const locale of locales) {
     for (const target of slugs) assert.ok(html.includes('href="' + config.baseUrl + prefix + target + '"'), 'Missing localized footer link ' + locale + ':' + target);
   }
 }
-console.log('PASS: nine staged legal pages and localized footer links');
+console.log('PASS: ' + locales.length * slugs.length + ' staged legal pages and localized footer links');

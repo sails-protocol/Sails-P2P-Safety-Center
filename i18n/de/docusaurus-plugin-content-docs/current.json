@@ -1,0 +1,22 @@
+{
+  "sidebar.safetySidebar.category.Scams and phishing": {
+    "message": "Betrug und Phishing",
+    "description": "The label for category Scams and phishing in sidebar safetySidebar"
+  },
+  "sidebar.safetySidebar.category.Payments": {
+    "message": "Zahlungen",
+    "description": "The label for category Payments in sidebar safetySidebar"
+  },
+  "sidebar.safetySidebar.category.Escrow and trades": {
+    "message": "Escrow und Trades",
+    "description": "The label for category Escrow and trades in sidebar safetySidebar"
+  },
+  "sidebar.safetySidebar.category.Professional trader operations": {
+    "message": "Abläufe für professionelle Trader",
+    "description": "The label for category Professional trader operations in sidebar safetySidebar"
+  },
+  "sidebar.safetySidebar.category.Disputes and evidence": {
+    "message": "Streitfälle und Nachweise",
+    "description": "The label for category Disputes and evidence in sidebar safetySidebar"
+  }
+}

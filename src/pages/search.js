@@ -7,7 +7,9 @@ import SafetyIcon from '../components/SafetyIcon';
 const copy = {
   en: ['Search guides', 'Search by risk, topic, or keyword', 'No results found'],
   'pt-BR': ['Buscar guias', 'Busque por risco, tema ou palavra-chave', 'Nenhum resultado encontrado'],
-  es: ['Buscar guías', 'Busca por riesgo, tema o palabra clave', 'No se encontraron resultados']
+  es: ['Buscar guías', 'Busca por riesgo, tema o palabra clave', 'No se encontraron resultados'],
+  fr: ['Rechercher des guides', 'Recherchez par risque, thème ou mot-clé', 'Aucun résultat trouvé'],
+  de: ['Leitfäden durchsuchen', 'Suche nach Risiko, Thema oder Stichwort', 'Keine Ergebnisse gefunden']
 };
 const normalizeSearch = value => String(value || "").normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase();
 export default function SearchPage() {
@@ -18,9 +20,9 @@ export default function SearchPage() {
   const [loading, setLoading] = useState(true);
   const indexUrl = siteConfig.baseUrl + 'knowledge/index.json';
   const [title, placeholder, empty] = copy[i18n.currentLocale] || copy.en;
-  const feedback = ({en:['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'], 'pt-BR':['Tente uma palavra mais curta ou consulte os guias por tema.', 'Explorar os guias', 'Resultados'], es:['Prueba una palabra más corta o consulta las guías por tema.', 'Explorar las guías', 'Resultados']})[i18n.currentLocale] || ['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'];
-  const loadingText = {en:'Loading guides…','pt-BR':'Carregando guias…',es:'Cargando guías…'}[i18n.currentLocale] || 'Loading guides…';
-  const errorMessage = {en:'Search index unavailable. Please try again later.', 'pt-BR':'A pesquisa está indisponível. Tente novamente mais tarde.', es:'La búsqueda no está disponible. Inténtalo de nuevo más tarde.'}[i18n.currentLocale] || 'Search index unavailable.';
+  const feedback = ({en:['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'], 'pt-BR':['Tente uma palavra mais curta ou consulte os guias por tema.', 'Explorar os guias', 'Resultados'], es:['Prueba una palabra más corta o consulta las guías por tema.', 'Explorar las guías', 'Resultados'], fr:['Essayez un mot plus court ou parcourez les guides par thème.', 'Parcourir les guides', 'Résultats'], de:['Versuche es mit einem kürzeren Wort oder sieh dir die Leitfäden nach Themen an.', 'Leitfäden ansehen', 'Ergebnisse']})[i18n.currentLocale] || ['Try a shorter word or browse the guides by topic.', 'Browse guides', 'Results'];
+  const loadingText = {en:'Loading guides…','pt-BR':'Carregando guias…',es:'Cargando guías…',fr:'Chargement des guides…',de:'Leitfäden werden geladen…'}[i18n.currentLocale] || 'Loading guides…';
+  const errorMessage = {en:'Search index unavailable. Please try again later.', 'pt-BR':'A pesquisa está indisponível. Tente novamente mais tarde.', es:'La búsqueda no está disponible. Inténtalo de nuevo más tarde.', fr:'L’index de recherche est indisponible. Veuillez réessayer plus tard.', de:'Der Suchindex ist nicht verfügbar. Bitte versuche es später noch einmal.'}[i18n.currentLocale] || 'Search index unavailable.';
   useEffect(() => {
     let active = true;
     fetch(indexUrl).then(r => {if (!r.ok) throw Error('index unavailable'); return r.json();})

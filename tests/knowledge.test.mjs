@@ -34,7 +34,7 @@ test('unsupported browsers degrade without registration; supported contexts rece
  controller.abort();assert.equal(await registerSafetyTools(context,tools,controller.signal),false);
 });
 test('scope tool returns interpretation boundaries without personal-data inputs',async()=>{
- const scope=await run('get_safety_portal_scope',{});assert.deepEqual(scope.locales,['en','pt-BR','es']);assert.ok(scope.interpretationRules.includes('not protocol policy'));
+ const scope=await run('get_safety_portal_scope',{});assert.deepEqual(scope.locales,['en','pt-BR','es','fr','de']);assert.ok(scope.interpretationRules.includes('not protocol policy'));
 });
 
 test('search requires every query term even when one matches the title',async()=>{
