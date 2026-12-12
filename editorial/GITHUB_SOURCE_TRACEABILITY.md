@@ -48,3 +48,7 @@ All four guides updated in EN/PT-BR/ES. No new production capability claim.
 - [Safety Center PR #39](https://github.com/sails-protocol/Sails-P2P-Safety-Center/pull/39), merged as [`13d2529`](https://github.com/sails-protocol/Sails-P2P-Safety-Center/commit/13d2529fd78d0a306b7c0c5d0f23aad4858a7874): arbitration safety guidance updated in EN/PT-BR/ES. The recorded ruling, required signatures and completed transfer must be checked separately; missing confirmation alone is not grounds for duplicate payment. Classification: conceptual safety guidance, not new protocol implementation, beta homologation or production authorization. Applicable authority references remain ADR-003, ADR-005 and RFC-021 above; their current acceptance status requires separate verification.
 - Protocol main observed at [`a125c10`](https://github.com/sails-protocol/Sails-Protocol/commit/a125c10da22115fe76f0d7604369b0c1402e4454). This observation does not certify the Day 0 gate or supersede the historical audit baseline.
 - Knowledge-index synchronization and human accessibility sign-off (#21) remain unverified by this evidence refresh.
+
+## Evidence refresh — 2026-12-12
+
+- [UX-024 / PR #941](https://github.com/sails-protocol/Sails-Protocol/pull/941): acceptance requirements for wallet signing and recovery before funding. Educational guidance in `conferir-envio.md` (EN/PT-BR/ES); no claim of implementation, homologation or production availability. Public index and deployment checks pending.
