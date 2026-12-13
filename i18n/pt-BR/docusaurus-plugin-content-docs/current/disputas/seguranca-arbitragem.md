@@ -24,6 +24,14 @@ Um árbitro pode ajudar a avaliar uma disputa, mas não comprova automaticamente
 - Uma decisão arbitral, por si só, não comprova a coleta das assinaturas exigidas nem a conclusão de uma transferência.
 - Se a execução permanecer incerta, utilize o processo documentado de suporte ou conciliação. Não presuma falha nem autorize pagamento duplicado apenas pela ausência de confirmação.
 
+## Desenho do Gen-2 — decisão e execução
+
+No desenho do Gen-2, uma pessoa designada decide a disputa. Registrar a decisão, por si só, não movimenta os fundos. Para executá-la, a parte favorecida e pelo menos dois dos três signatários da execução precisam assinar. Esses signatários verificam a decisão e o destino dos fundos, mas não votam sobre quem tem razão.
+
+O fluxo pode seguir se um signatário estiver indisponível, desde que todas as demais assinaturas exigidas sejam obtidas. Isso não corrige uma decisão errada ou maliciosa. A independência dos signatários ainda não foi comprovada. O Gen-2 não está disponível em produção.
+
+Este desenho é separado do fluxo atual de escrow Bitcoin.
+
 ## Se um árbitro agir de má-fé
 Registre o ocorrido pelo canal formal disponível. Não presuma que eleição, caução, perda de colateral ou desbloqueio estejam implementados sem política aprovada e evidência técnica do protocolo em produção.
 
