@@ -24,6 +24,14 @@ An arbitrator helps assess a dispute; they do not automatically verify bank sett
 - A ruling does not by itself prove that the required signatures were collected or that a transfer was completed.
 - If execution remains uncertain, use the documented support or reconciliation process. Do not assume failure or authorize a duplicate payment solely because confirmation is missing.
 
+## Gen-2 design — decision and execution
+
+In the Gen-2 design, a designated person decides the dispute. Recording the decision does not, by itself, move funds. To execute it, the favored party and at least two of the three execution signers must sign. These signers verify the decision and the destination of the funds but do not vote on which party is right.
+
+The process can proceed if one signer is unavailable, provided all other required signatures are obtained. This does not correct an incorrect or malicious decision. The independence of the signers has not yet been demonstrated. Gen-2 is not available in production.
+
+This design is separate from the current Bitcoin escrow flow.
+
 ## If an arbitrator acts in bad faith
 Record the event through the platform's documented escalation path. Do not assume an arbitrator's bond, election, slashing or withdrawal process is live unless the deployed protocol explicitly documents and proves it.
 
