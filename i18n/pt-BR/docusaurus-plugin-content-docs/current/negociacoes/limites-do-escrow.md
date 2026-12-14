@@ -16,3 +16,7 @@ O escrow pode estabelecer condições para movimentação de criptoativos em uma
 Confirme os termos da negociação e as instruções de pagamento nos canais autorizados. Interrompa a operação diante de divergências e preserve evidências com cuidado à privacidade.
 
 **Status:** explicação conceitual. Qualquer afirmação específica sobre mecanismos do Sails Protocol exige referência a implementação e evidências verificadas.
+
+## Desenho do Gen-2 (não disponível em produção)
+
+Registrar uma decisão de disputa não movimenta fundos por si só. No desenho do Gen-2, a execução exige a parte favorecida e pelo menos dois de três signatários da execução. Este não é o fluxo atual de escrow Bitcoin. Consulte [segurança na arbitragem](../disputas/seguranca-arbitragem.md) para conhecer os limites desse desenho.
