@@ -15,3 +15,7 @@ Escrow may establish conditions for moving cryptoassets during a trade. **It doe
 Confirm trade terms and payment instructions through authorized channels. Stop when details conflict and preserve evidence while protecting privacy.
 
 **Status:** conceptual explanation. Any specific claim about Sails Protocol mechanisms requires verified implementation evidence.
+
+## Gen-2 design (not available in production)
+
+Recording a dispute decision does not itself move funds. In the Gen-2 design, execution requires the favored party and at least two of three execution signers. This is not the current Bitcoin escrow flow. See [arbitration safety](../disputas/seguranca-arbitragem.md) for the limits of this design.
