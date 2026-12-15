@@ -35,3 +35,7 @@ title: How to preserve evidence
 ## Claims, proofs and verification
 
 A claim is a statement, not proof that an event occurred. A proof or attached file can support a claim, while a verification records a separate check. None automatically establishes payment finality, ownership or a favorable ruling. See the reconciled SDK documentation in [PR #798](https://github.com/sails-protocol/Sails-Protocol/pull/798).
+
+## Gen-2 design (not available in production)
+
+A recorded dispute decision is not evidence that funds have moved. In the Gen-2 design, the decision and its execution are separate; preserve the decision reference and verify the actual transaction status independently. See [arbitration safety](./seguranca-arbitragem.md).
