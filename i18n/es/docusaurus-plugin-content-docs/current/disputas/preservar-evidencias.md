@@ -35,3 +35,7 @@ title: Cómo conservar pruebas
 ## Alegaciones, pruebas y verificaciones
 
 Una alegación es una declaración, no una prueba de que ocurrió un evento. Una prueba o archivo adjunto puede respaldar una alegación, mientras que una verificación registra una comprobación distinta. Ninguno establece automáticamente la finalidad del pago, la titularidad ni una resolución favorable. Consulta la documentación reconciliada del SDK en la [PR #798](https://github.com/sails-protocol/Sails-Protocol/pull/798).
+
+## Diseño de Gen-2 (no disponible en producción)
+
+Una decisión de disputa registrada no demuestra que se hayan movido fondos. En el diseño de Gen-2, la decisión y su ejecución son distintas; conserva la referencia de la decisión y verifica por separado el estado de la transacción efectiva. Consulta [seguridad del arbitraje](./seguranca-arbitragem.md).
