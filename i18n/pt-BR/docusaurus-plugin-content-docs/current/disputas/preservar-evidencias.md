@@ -36,3 +36,7 @@ title: Como preservar evidências
 ## Alegações, provas e verificações
 
 Uma alegação é uma declaração, não uma prova de que um evento ocorreu. Uma prova ou arquivo anexado pode sustentar uma alegação, enquanto uma verificação registra uma checagem distinta. Nenhum deles estabelece automaticamente finalidade do pagamento, titularidade ou decisão favorável. Consulte a documentação reconciliada do SDK na [PR #798](https://github.com/sails-protocol/Sails-Protocol/pull/798).
+
+## Desenho do Gen-2 (não disponível em produção)
+
+Uma decisão de disputa registrada não comprova movimentação de fundos. No desenho do Gen-2, decisão e execução são separadas; preserve a referência da decisão e verifique separadamente o estado da transação efetiva. Consulte [segurança da arbitragem](./seguranca-arbitragem.md).
