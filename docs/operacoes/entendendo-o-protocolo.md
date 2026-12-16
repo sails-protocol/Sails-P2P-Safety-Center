@@ -31,6 +31,10 @@ A token's name does not uniquely identify its blockchain, settlement rail, walle
 
 For example, do not send funds on a network merely because the same asset ticker appears in a listing. Verify the exact asset, network, address, amount and applicable settlement mechanism.
 
+## FAQ: does a Gen-2 dispute decision guarantee settlement?
+
+No. In the approved design, a designated person decides the dispute, but execution requires the favored party and at least two of three execution signers. Missing signatures may prevent settlement; the signature threshold does not correct a wrong or malicious decision. Signer independence has not been demonstrated. Gen-2 is not available in production. See [arbitration safety](../disputas/seguranca-arbitragem.md).
+
 ## Practical checklist
 
 1. Identify the actual application, counterparty, operator and settlement mechanism.
