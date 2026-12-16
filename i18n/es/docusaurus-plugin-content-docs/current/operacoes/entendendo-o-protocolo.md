@@ -31,6 +31,10 @@ El nombre de un token no identifica por sí solo la blockchain, el mecanismo de 
 
 Por ejemplo, no envíes fondos por una red solo porque el mismo símbolo aparece en la oferta. Verifica activo, red, dirección, importe y mecanismo de liquidación.
 
+## Pregunta frecuente: ¿una decisión de disputa Gen-2 garantiza la liquidación?
+
+No. En el diseño aprobado, una persona designada decide la disputa, pero la ejecución exige a la parte favorecida y al menos dos de los tres firmantes de la ejecución. La falta de firmas puede impedir la liquidación; el requisito de firmas no corrige una decisión errónea o maliciosa. La independencia de los firmantes aún no ha sido demostrada. Gen-2 no está disponible en producción. Consulta [seguridad del arbitraje](../disputas/seguranca-arbitragem.md).
+
 ## Lista práctica
 
 1. Identifica aplicación, contraparte, operador y mecanismo de liquidación.
