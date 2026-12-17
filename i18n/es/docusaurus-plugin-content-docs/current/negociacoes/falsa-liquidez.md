@@ -22,3 +22,5 @@ Una oferta no demuestra disponibilidad real. No debe suponerse implementada la d
 **Estado:** orientación educativa general; no constituye una función automática implementada ni una garantía de recuperación.
 
 **Fuente:** [Catálogo de amenazas de Sails Protocol](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
+
+La implementación de referencia verifica que la declaración firmada de capacidad corresponda a la revisión aceptada de la oferta y reserva capacidad cuando se completa el compromiso bilateral. La capacidad declarada no demuestra saldo en la billetera, depósito exitoso ni liquidación. La disponibilidad en producción no está demostrada. [Contrato de la API E25](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/E25_COMMITMENT_PAIR_API.md).
