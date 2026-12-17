@@ -38,3 +38,5 @@ Uma recomendação não substitui as verificações nem garante resultado. Este 
 **Fonte:** [Documentação de agentes e limites](https://github.com/sails-protocol/sails-protocol-docs/blob/1d34c3d37a5b1a791364d0248afdc8e9ed90bf01/guides/ai-agents.mdx).
 
 **Revisão editorial:** 2026-10-10.
+
+Um pedido de um suposto agente de IA do Sails para acessar seu banco ou iniciar um pagamento PIX, ACH ou SEPA contraria o limite arquitetural aprovado do QVAC. Confira pagamentos fiduciários diretamente no banco ou provedor de pagamento. Essa regra não comprova disponibilidade de agentes em produção. [Fonte: RFC-016](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/rfcs/RFC-016-qvac-crypto-native-agent-boundary.md).
