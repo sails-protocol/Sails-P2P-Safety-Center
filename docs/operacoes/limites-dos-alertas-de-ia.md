@@ -38,3 +38,5 @@ A recommendation does not replace verification or guarantee an outcome. This art
 **Source:** [Agent documentation and limitations](https://github.com/sails-protocol/sails-protocol-docs/blob/1d34c3d37a5b1a791364d0248afdc8e9ed90bf01/guides/ai-agents.mdx).
 
 **Editorial review:** 2026-10-10.
+
+A request from a purported Sails AI agent to log in to your bank or initiate a PIX, ACH or SEPA payment is inconsistent with the accepted QVAC architectural boundary. Verify fiat payments directly through your bank or payment provider. This rule does not establish that any agent is available in production. [Source: RFC-016](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/rfcs/RFC-016-qvac-crypto-native-agent-boundary.md).
