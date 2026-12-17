@@ -35,6 +35,8 @@ Do not repeat payment to make the screen advance. Do not cancel and reopen a tra
 
 Resolution methods and timing depend on the provider. This guide promises neither reversal nor recovery and does not claim Sails automatically reconciles unknown outcomes. Share references only through channels necessary for the case.
 
+The updated technical investigation records bounded recovery and restart reconciliation for the WDK_USDT_EVM reference rail. That rail remains ineligible for production; this is not evidence of universal automatic recovery.
+
 **Claim status:** general educational guidance. The cited technical investigation documents evidence and limitations, not proof of production recovery.
 
 ## Related guides
@@ -43,6 +45,6 @@ Resolution methods and timing depend on the provider. This guide promises neithe
 - [Payment reconciliation](./conciliacao-de-pagamentos.md)
 - [Checks before sending](../negociacoes/conferir-envio.md)
 
-**Source:** [Unknown-outcome and retry-safety investigation](https://github.com/sails-protocol/Sails-Protocol/blob/be6d3bc2ddfc384cfafa4276e01b8aacc096d421/docs/WDK_UNKNOWN_OUTCOME_RETRY_SAFETY.md).
+**Source:** [Unknown-outcome and retry-safety investigation](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/WDK_UNKNOWN_OUTCOME_RETRY_SAFETY.md).
 
-**Editorial review:** 2026-10-10.
+**Editorial review:** 2026-12-17.
