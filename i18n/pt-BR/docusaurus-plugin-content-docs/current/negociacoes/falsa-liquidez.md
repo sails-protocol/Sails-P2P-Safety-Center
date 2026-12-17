@@ -22,3 +22,5 @@ Uma oferta não comprova disponibilidade real. Detecção automática de liquide
 **Status:** orientação educativa geral; não representa funcionalidade automática implementada ou garantia de recuperação.
 
 **Fonte:** [Catálogo de ameaças do Sails Protocol](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
+
+A implementação de referência verifica se a declaração assinada de capacidade corresponde à revisão aceita da oferta e reserva capacidade quando o compromisso bilateral é concluído. Capacidade declarada não comprova saldo na carteira, depósito bem-sucedido ou liquidação. A disponibilidade em produção não está comprovada. [Contrato da API E25](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/E25_COMMITMENT_PAIR_API.md).
