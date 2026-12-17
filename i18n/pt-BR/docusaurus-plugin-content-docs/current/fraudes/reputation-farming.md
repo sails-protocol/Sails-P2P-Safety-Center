@@ -19,6 +19,8 @@ title: Manipulação de reputação e golpes de saída
 ## Limites
 Reputação não garante identidade nem honestidade futura. Análise de grafos Sybil, decaimento temporal e diversidade de contrapartes constam como planejados no repositório.
 
+Um Vouch é um endosso de um participante, não uma garantia de identidade ou pagamento. O código de referência reduz a reputação de quem concedeu o Vouch quando ele é queimado. Isso não comprova que o mecanismo esteja habilitado no seu aplicativo. [Fonte](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/src/modules/open-reputation/vouch.service.ts).
+
 **Status:** orientação educativa geral; não representa funcionalidade automática implementada ou garantia de recuperação.
 
 **Fonte:** [Catálogo de ameaças do Sails Protocol](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
