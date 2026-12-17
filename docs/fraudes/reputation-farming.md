@@ -19,6 +19,8 @@ title: Reputation farming and exit scams
 ## Limits
 Reputation is a risk signal, not an identity guarantee. Colluding accounts may manufacture apparent activity, and a legitimate account may later be compromised. Neither high trade volume nor a signed payment account eliminates loss risk.
 
+A Vouch is a participant's endorsement, not a guarantee of identity or payment. The reference code reduces the endorser's reputation when a Vouch is burned. This does not establish that the mechanism is enabled in your application. [Source](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/src/modules/open-reputation/vouch.service.ts).
+
 **Claim status:** general safety guidance. The protocol's anti-Sybil graph analysis, time decay, and counterparty-diversity scoring are described as planned, not universally deployed controls.
 
 **Protocol references:** [Sybil mitigation strategy](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/security/SYBIL_MITIGATION.md), [RFC-021](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/rfcs/RFC-021-market-based-arbitration-and-payment-trust.md).
