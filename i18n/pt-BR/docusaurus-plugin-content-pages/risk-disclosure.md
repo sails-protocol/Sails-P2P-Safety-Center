@@ -18,6 +18,10 @@ Confira ativo, rede, valor, destino, instruções de pagamento, taxas, modelo de
 - **Privacidade:** registros públicos de blockchain e identificadores pseudônimos podem ser correlacionados; metadados e evidências de disputas podem expor informações pessoais. Nem todos os tipos de mensagem são necessariamente criptografados. Consulte a Política de Privacidade para informações específicas da implantação.
 - **Legislação e serviços externos:** restrições, termos de provedores, requisitos de verificação e leis variam conforme a jurisdição. Código aberto e denominações técnicas de não custódia não estabelecem isenção regulatória.
 
+## Riscos da arbitragem Gen-2 (desenho em revisão)
+
+No desenho do Gen-2, uma pessoa designada decide a disputa; a execução exige a parte favorecida e pelo menos dois dos três signatários da execução. Os signatários verificam a decisão e o destino, não o mérito da disputa. A indisponibilidade de um signatário não impede necessariamente a execução se todas as demais assinaturas exigidas forem obtidas, mas a falta de assinaturas obrigatórias pode atrasar ou impedir a liquidação. Esse arranjo não corrige uma decisão errada ou maliciosa. A independência dos signatários ainda não foi comprovada. O Gen-2 não está disponível em produção; o fluxo atual de escrow de Bitcoin é separado.
+
 ## Entendendo a incerteza da liquidação
 
 
