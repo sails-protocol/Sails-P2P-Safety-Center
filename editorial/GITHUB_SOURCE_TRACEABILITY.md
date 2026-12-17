@@ -53,3 +53,9 @@ All four guides updated in EN/PT-BR/ES. No new production capability claim.
 
 - CTO financial wording approval supplied on 2026-12-12: designated decision maker; favored party plus at least two of three execution signers; no vote on merits; no demonstrated independence or production availability. Classification: approved editorial description of design, not homologation. Primary repository authority still requires reconciliation against ADR-003, ADR-005 and RFC-021; no source SHA claimed for this approval.
 - Draft coverage: arbitration safety, escrow limits and dispute evidence preservation (EN/PT-BR/ES). Current Bitcoin escrow flow remains separate. Editorial validation and public index verification pending; FR/DE excluded from publication.
+
+## Evidence refresh — 2026-12-17 (draft, publication HOLD)
+
+- Consolidated coverage: arbitration safety, escrow limits, dispute evidence, protocol FAQ and risk disclosure (EN/PT-BR/ES). Risk disclosure remains review candidate v0.7, not effective; legal review and operator details remain pending. No change to legal status, URLs or interactive components.
+- Source: CTO financial wording approval recorded above and CTO editorial instruction supplied 2026-12-17. Risk wording preserves the approved decision/execution distinction, availability limits, residual malicious-decision risk and unproven signer independence. No new protocol implementation or production claim. Repository authority reconciliation and independent editorial validation remain pending.
+- Publication HOLD remains in force. PR #44 is a separate priority; no merge or deployment authorized by this draft. Generated and public indexes must be checked after authorized build/deploy.
