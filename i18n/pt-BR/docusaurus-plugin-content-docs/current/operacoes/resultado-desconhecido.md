@@ -35,6 +35,8 @@ Não repita o pagamento para fazer a tela avançar. Não cancele e abra outra ne
 
 O prazo e a forma de esclarecimento dependem do provedor. Este guia não promete reversão ou recuperação e não afirma que o Sails reconcilia automaticamente resultados desconhecidos. Compartilhe referências apenas pelos canais necessários ao caso.
 
+A investigação técnica atualizada registra recuperação delimitada e reconciliação após reinício para o método de referência WDK_USDT_EVM. Esse método continua inelegível para produção; isso não comprova recuperação automática universal.
+
 **Status:** orientação educativa geral. A investigação técnica citada descreve evidências e limitações; não prova recuperação em produção.
 
 ## Guias relacionados
@@ -43,6 +45,6 @@ O prazo e a forma de esclarecimento dependem do provedor. Este guia não promete
 - [Conciliação de pagamentos](./conciliacao-de-pagamentos.md)
 - [Conferência antes do envio](../negociacoes/conferir-envio.md)
 
-**Fonte:** [Investigação sobre resultado desconhecido e repetição de operações](https://github.com/sails-protocol/Sails-Protocol/blob/be6d3bc2ddfc384cfafa4276e01b8aacc096d421/docs/WDK_UNKNOWN_OUTCOME_RETRY_SAFETY.md).
+**Fonte:** [Investigação sobre resultado desconhecido e repetição de operações](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/WDK_UNKNOWN_OUTCOME_RETRY_SAFETY.md).
 
-**Revisão editorial:** 2026-10-10.
+**Revisão editorial:** 2026-12-17.
