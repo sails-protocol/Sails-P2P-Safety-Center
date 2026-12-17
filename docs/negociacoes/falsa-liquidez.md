@@ -22,3 +22,5 @@ An offer's appearance does not prove available liquidity, and a platform may hav
 **Claim status:** general safety guidance. The Sails Protocol threat registry identifies fake liquidity as a high-severity threat; QVAC-based offer scoring is not a universally implemented safeguard.
 
 **Protocol reference:** [Threat model](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
+
+The reference implementation checks that a signed offer capacity declaration matches the accepted offer revision and reserves capacity when the bilateral commitment is completed. Declared capacity is not proof of wallet funds, a successful deposit or settlement. Production availability is not established. [E25 API contract](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/E25_COMMITMENT_PAIR_API.md).
