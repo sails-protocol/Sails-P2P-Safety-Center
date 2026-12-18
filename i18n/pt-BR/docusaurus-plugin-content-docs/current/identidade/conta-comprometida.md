@@ -16,3 +16,7 @@ title: Suspeita de conta comprometida
 **Atenção:** apagar um método de pagamento da interface não significa necessariamente revogar permissões já concedidas ou alterar termos de negociações em andamento. Confirme as garantias efetivas do serviço utilizado.
 
 **Status:** orientação geral; nenhuma capacidade de revogação cross-app é afirmada como implementada.
+
+## Revogar permissões não é reverter uma transação
+
+Segundo a política de capacidades aprovada, uma permissão revogada ou expirada não pode autorizar um novo compromisso de execução. Outra permissão independentemente válida ainda pode autorizar a operação inalterada. A revogação após o registro durável da autorização de execução não cancela automaticamente a operação nem reverte uma transferência. Confira o estado real da operação antes de tentar outro pagamento. A implementação de referência possui uma verificação de execução condicionada à configuração; isso não comprova disponibilidade em produção nem revogação universal de sessões. [ADR-004](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/adr/ADR-004-capability-grant-temporal-authority.md).
