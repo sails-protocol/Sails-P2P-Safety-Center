@@ -15,3 +15,7 @@ title: Sospecha de cuenta comprometida
 **Atención:** eliminar un método de pago de la interfaz no significa necesariamente revocar permisos ya concedidos ni modificar operaciones en curso. Verifica las garantías reales del servicio.
 
 **Estado:** orientación general; no se afirma que exista una función implementada de revocación entre aplicaciones.
+
+## Revocar permisos no equivale a revertir una transacción
+
+Según la política de capacidades aprobada, un permiso revocado o vencido no puede autorizar un nuevo compromiso de ejecución. Otro permiso independientemente válido aún puede autorizar la operación sin cambios. La revocación posterior al registro duradero de la autorización de ejecución no cancela automáticamente la operación ni revierte una transferencia. Comprueba el estado real de la operación antes de intentar otro pago. La implementación de referencia tiene una comprobación de ejecución condicionada a la configuración; esto no demuestra disponibilidad en producción ni revocación universal de sesiones. [ADR-004](https://github.com/sails-protocol/Sails-Protocol/blob/bc834bee153c05bca51ceb1f97ba1daa93fe9a12/docs/adr/ADR-004-capability-grant-temporal-authority.md).
