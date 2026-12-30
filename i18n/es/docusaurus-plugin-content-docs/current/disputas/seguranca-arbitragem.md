@@ -32,6 +32,10 @@ El proceso puede continuar si un firmante no está disponible, siempre que se ob
 
 Este diseño es independiente del flujo actual de escrow de Bitcoin.
 
+## Separación de roles y evidencias actuales
+
+La implementación de referencia ahora comprueba identidades de participantes distintas entre comprador, vendedor, titular de la clave de decisión y operadores del escrow en las etapas aplicables anteriores al depósito ([#1015](https://github.com/sails-protocol/Sails-Protocol/pull/1015)). Identidades registradas diferentes no demuestran que personas u organizaciones distintas las controlen. El ensayo Gen-2 documentado en la [#1016](https://github.com/sails-protocol/Sails-Protocol/pull/1016) incluye la apertura de disputas y decisiones activadas por las pruebas; no se demostró decidir la disputa desde la propia pantalla del árbitro. Son resultados limitados al repositorio y a regtest, no un servicio de arbitraje en producción.
+
 ## Si un árbitro actúa de mala fe
 Registra el incidente por el canal formal disponible. No supongas que la elección, la garantía, la penalización o la retirada del colateral están implementadas sin una política aprobada y evidencia técnica en producción.
 
