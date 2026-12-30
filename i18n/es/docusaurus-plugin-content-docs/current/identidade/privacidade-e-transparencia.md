@@ -8,7 +8,7 @@ Esta guía explica la implementación de referencia inspeccionada el 05/12/2026.
 
 ## Por dónde pasan sus datos
 
-1. **Su dispositivo:** el navegador de referencia cifra localmente las claves privadas de identidad y escrow. Proteja la contraseña y las copias verificadas. Un dispositivo desbloqueado o comprometido puede exponer secretos; otras carteras pueden almacenar claves de forma diferente.
+1. **Su dispositivo:** compruebe dónde y cómo su cartera almacena y utiliza sus claves. Proteja sus credenciales de acceso y copias de seguridad verificadas, mantenga el dispositivo seguro y recuerde que un dispositivo desbloqueado o comprometido puede exponer secretos. No presuponga que el almacenamiento, la protección y la recuperación de claves funcionan de la misma manera en carteras y diseños de escrow diferentes.
 2. **El nodo:** identidad pública, reputación, ofertas, operaciones, instrucciones de pago, mensajes, pruebas y registros operativos pueden ser necesarios para la coordinación. La identidad por clave pública es seudónima, no anónima.
 3. **Otras partes y servicios externos:** contrapartes, revisores autorizados de disputas, servicios de red y almacenamiento de pruebas pueden recibir información pertinente. Los registros públicos de blockchain pueden copiarse y correlacionarse. Los nodos independientes tienen sus propias prácticas.
 
