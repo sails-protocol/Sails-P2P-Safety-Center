@@ -32,6 +32,10 @@ O fluxo pode seguir se um signatário estiver indisponível, desde que todas as 
 
 Este desenho é separado do fluxo atual de escrow Bitcoin.
 
+## Separação de papéis e evidências atuais
+
+A implementação de referência agora verifica identidades de participantes distintas entre comprador, vendedor, titular da chave de decisão e operadores do escrow nas etapas aplicáveis anteriores ao depósito ([#1015](https://github.com/sails-protocol/Sails-Protocol/pull/1015)). Identidades cadastradas diferentes não comprovam que pessoas ou organizações distintas as controlam. O ensaio Gen-2 documentado na [#1016](https://github.com/sails-protocol/Sails-Protocol/pull/1016) inclui a abertura de disputas e decisões acionadas pelos testes; decidir a disputa pela própria tela do árbitro não foi demonstrado. São resultados limitados ao repositório e ao regtest, não um serviço de arbitragem em produção.
+
 ## Se um árbitro agir de má-fé
 Registre o ocorrido pelo canal formal disponível. Não presuma que eleição, caução, perda de colateral ou desbloqueio estejam implementados sem política aprovada e evidência técnica do protocolo em produção.
 
