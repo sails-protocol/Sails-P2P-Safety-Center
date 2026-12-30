@@ -8,7 +8,7 @@ This guide explains the reference implementation inspected on 2026-12-05. It is 
 
 ## Where your information goes
 
-1. **Your device:** the reference browser encrypts its identity and escrow private keys locally. Protect the passphrase and verified backups. An unlocked or compromised device can expose secrets; other wallets may implement storage differently.
+1. **Your device:** check where and how your wallet stores and uses your keys. Protect your access credentials and verified backups, keep your device secure, and remember that an unlocked or compromised device can expose secrets. Do not assume key storage, protection and recovery work the same way across wallets and escrow designs.
 2. **The node:** public identity, reputation, offers, trades, payment instructions, messages, evidence and operational records may be needed for coordination. Public-key identity is pseudonymous, not anonymous.
 3. **Other parties and external services:** counterparties, authorized dispute reviewers, network services and evidence storage may receive relevant information. Public blockchain records can be copied and linked to other data. Independent nodes have their own practices.
 
