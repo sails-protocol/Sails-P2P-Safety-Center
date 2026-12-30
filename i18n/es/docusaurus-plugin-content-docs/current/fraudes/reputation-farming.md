@@ -25,6 +25,12 @@ Un Vouch es un aval de un participante, no una garantía de identidad o pago. El
 
 **Fuente:** [Catálogo de amenazas de Sails Protocol](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
 
+## Cómo interpretar las estadísticas de disputas
+
+Observa juntos el número de operaciones con disputa y el tamaño del historial. Una operación disputada de dos y cincuenta de cien dan igualmente el 50%, pero los tamaños de las muestras son distintos. Un dato ausente o un historial sin operaciones elegibles no demuestra un historial sin incidentes. Una disputa no prueba por sí sola un fraude ni una resolución en contra del participante.
+
+El repositorio de referencia de Sails añade una medida por operación en la [#1020](https://github.com/sails-protocol/Sails-Protocol/pull/1020), contando una sola vez por participante cada operación elegible completada o disputada. El componente reutilizable del SDK muestra los recuentos junto a la tasa cuando están disponibles ([#1024](https://github.com/sails-protocol/Sails-Protocol/pull/1024)); los nodos antiguos pueden omitir los nuevos campos. Es código integrado, no una prueba de disponibilidad universal ni de preparación para producción.
+
 ## Continúa leyendo
 
 - [Presión y amenazas por valoraciones](./pressao-por-avaliacao.md)
