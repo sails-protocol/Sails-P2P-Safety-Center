@@ -25,6 +25,12 @@ Um Vouch é um endosso de um participante, não uma garantia de identidade ou pa
 
 **Fonte:** [Catálogo de ameaças do Sails Protocol](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/THREAT_MODEL.md).
 
+## Como interpretar as estatísticas de disputas
+
+Observe juntos o número de negociações com disputa e o tamanho do histórico. Uma negociação em disputa entre duas e cinquenta entre cem resultam igualmente em 50%, mas os tamanhos das amostras são diferentes. Uma informação ausente ou um histórico sem negociações elegíveis não comprova um histórico sem ocorrências. A existência de uma disputa não prova, por si só, fraude nem uma decisão contra o participante.
+
+O repositório de referência do Sails acrescenta uma medida por negociação na [#1020](https://github.com/sails-protocol/Sails-Protocol/pull/1020), contando uma única vez por participante cada negociação elegível concluída ou disputada. O componente reutilizável do SDK exibe as contagens junto à taxa quando disponíveis ([#1024](https://github.com/sails-protocol/Sails-Protocol/pull/1024)); nós antigos podem omitir os novos campos. Trata-se de código integrado, não de comprovação de disponibilidade universal ou prontidão para produção.
+
 ## Continue a leitura
 
 - [Pressão por avaliação negativa](./pressao-por-avaliacao.md)
