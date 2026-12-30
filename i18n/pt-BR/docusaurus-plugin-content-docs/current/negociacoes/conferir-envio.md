@@ -5,6 +5,12 @@ title: Confira ativo, rede, endereço e taxas
 
 **Cenário:** você está prestes a enviar criptoativos. Um nome de ativo ou endereço aparentemente correto não basta para confirmar que o destinatário aceita o envio na rede escolhida.
 
+## Antes de depositar em escrow
+
+Conectar uma carteira não comprova que ela consegue assinar as transações exigidas pelo escrow ou recuperar o acesso posteriormente. Confira os requisitos documentados de assinatura e recuperação antes de depositar. Mantenha sua frase de recuperação em segredo e fora do Market; nunca a informe no Market nem ao suporte. Se houver dúvida sobre compatibilidade ou recuperação, não deposite.
+
+A [UX-024 (PR #941)](https://github.com/sails-protocol/Sails-Protocol/pull/941) registra requisitos de aceitação, não comprovação de disponibilidade em produção.
+
 ## Checklist antes de confirmar
 
 1. Confira o ativo exato, a rede de envio e a rede aceita no destino, usando as instruções autenticadas da negociação e do serviço recebedor.

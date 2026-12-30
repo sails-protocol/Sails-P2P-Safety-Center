@@ -5,6 +5,12 @@ title: Comprueba activo, red, dirección y comisiones
 
 **Situación:** vas a enviar criptoactivos. Un nombre de activo o una dirección aparentemente correcta no bastan para confirmar que el destinatario acepta el envío por la red seleccionada.
 
+## Antes de depositar en escrow
+
+Conectar una cartera no demuestra que pueda firmar las transacciones exigidas por el escrow ni recuperar el acceso posteriormente. Comprueba los requisitos documentados de firma y recuperación antes de depositar. Mantén tu frase de recuperación en secreto y fuera del Market; nunca la introduzcas en el Market ni la entregues al soporte. Si tienes dudas sobre la compatibilidad o la recuperación, no deposites.
+
+La [UX-024 (PR #941)](https://github.com/sails-protocol/Sails-Protocol/pull/941) registra requisitos de aceptación, no una prueba de disponibilidad en producción.
+
 ## Antes de confirmar
 
 1. Verifica el activo exacto, la red de envío y la red aceptada en destino mediante instrucciones autenticadas de la operación y del servicio receptor.

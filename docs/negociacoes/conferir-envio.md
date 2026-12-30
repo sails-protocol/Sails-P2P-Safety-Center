@@ -5,6 +5,12 @@ title: Check asset, network, address and fees
 
 **Scenario:** you are about to send crypto. An asset name or apparently correct address alone does not establish that the recipient accepts payment on your selected network.
 
+## Before funding an escrow
+
+Connecting a wallet does not prove that it can sign the transactions required by an escrow or recover access later. Check the documented signing and recovery requirements before depositing. Keep your recovery phrase private and outside the Market; never enter it into the Market or send it to support. If compatibility or recovery is uncertain, do not deposit.
+
+[UX-024 (PR #941)](https://github.com/sails-protocol/Sails-Protocol/pull/941) records acceptance requirements, not proof of production availability.
+
 ## Before confirming
 
 1. Verify the exact asset, sending network and network accepted at the destination using authenticated trade and receiving-service instructions.
