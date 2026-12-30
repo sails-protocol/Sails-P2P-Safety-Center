@@ -25,6 +25,12 @@ A Vouch is a participant's endorsement, not a guarantee of identity or payment. 
 
 **Protocol references:** [Sybil mitigation strategy](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/security/SYBIL_MITIGATION.md), [RFC-021](https://github.com/sails-protocol/Sails-Protocol/blob/main/docs/rfcs/RFC-021-market-based-arbitration-and-payment-trust.md).
 
+## How to read dispute statistics
+
+Look at the number of disputed trades and the size of the history together. One disputed trade out of two and fifty out of a hundred both give 50%, but the sample sizes differ. A missing figure or a history with no eligible trades is not evidence of a clean record. A dispute is not itself proof of fraud or a ruling against the participant.
+
+The Sails reference repository adds a per-trade measure in [#1020](https://github.com/sails-protocol/Sails-Protocol/pull/1020), counting each eligible completed or disputed trade once per participant. The reusable SDK badge shows the counts with the rate when available ([#1024](https://github.com/sails-protocol/Sails-Protocol/pull/1024)); older nodes may omit the new fields. This is integrated code, not a production-readiness or universal availability claim.
+
 ## Continue reading
 
 - [Pressure and threats over trade ratings](./pressao-por-avaliacao.md)
