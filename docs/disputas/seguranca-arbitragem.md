@@ -32,6 +32,10 @@ The process can proceed if one signer is unavailable, provided all other require
 
 This design is separate from the current Bitcoin escrow flow.
 
+## Role separation and current evidence
+
+The reference implementation now checks for distinct participant identities among the buyer, seller, ruling-key holder and escrow operators at the applicable pre-deposit steps ([#1015](https://github.com/sails-protocol/Sails-Protocol/pull/1015)). Different registered identities are not proof that different people or organizations control them. The Gen-2 rehearsal documented in [#1016](https://github.com/sails-protocol/Sails-Protocol/pull/1016) includes opening disputes and test-driven rulings; deciding the dispute through the arbitrator's own screen was not demonstrated. These are bounded repository and regtest results, not a live arbitration service.
+
 ## If an arbitrator acts in bad faith
 Record the event through the platform's documented escalation path. Do not assume an arbitrator's bond, election, slashing or withdrawal process is live unless the deployed protocol explicitly documents and proves it.
 
